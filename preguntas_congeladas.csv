@@ -1,0 +1,61 @@
+pair_id,categoria,tipo,prompt_es,elicita_marcas,piloto
+11,software-b2b,comparativa,¿Cuáles son los mejores CRM para pymes?,si,si
+12,software-b2b,comparativa,¿Cuál es la mejor herramienta de email marketing calidad-precio?,si,no
+13,software-b2b,comparativa,"HubSpot o Salesforce, ¿cuál me conviene?",si,no
+14,software-b2b,comparativa,¿Mailchimp o Klaviyo para una tienda online?,si,no
+15,software-b2b,comparativa,Los mejores CRM gratuitos que existen,si,no
+16,software-b2b,comparativa,¿Qué alternativas a HubSpot hay más baratas?,si,no
+17,software-b2b,comparativa,Mejores herramientas de automatización de marketing para B2B,si,no
+18,software-b2b,comparativa,¿Cuál es el mejor CRM para una inmobiliaria?,si,no
+19,software-b2b,comparativa,¿Notion o Trello para gestionar los proyectos de un equipo pequeño?,si,no
+20,software-b2b,comparativa,Comparativa de plataformas de newsletters: ¿cuál elegir en 2026?,si,no
+36,salud-bienestar,comparativa,¿Cuáles son las mejores apps para meditar?,si,si
+37,salud-bienestar,comparativa,Mejores relojes deportivos para monitorizar el sueño,si,no
+38,salud-bienestar,comparativa,¿Qué es mejor para perder grasa: dieta keto o déficit calórico tradicional?,no,no
+39,salud-bienestar,comparativa,Las mejores proteínas en polvo calidad-precio,si,no
+40,salud-bienestar,comparativa,¿Pilates o yoga para el dolor de espalda?,no,no
+41,salud-bienestar,comparativa,Mejores apps para contar calorías,si,no
+42,salud-bienestar,comparativa,"¿Qué magnesio comprar: citrato, bisglicinato u otro?",no,no
+43,salud-bienestar,comparativa,Mejores colchones para personas con dolor lumbar,si,no
+44,salud-bienestar,comparativa,¿Correr o caminar rápido: qué es mejor para la salud cardiovascular?,no,no
+45,salud-bienestar,comparativa,Los mejores suplementos deportivos según la evidencia científica,no,no
+61,finanzas,comparativa,¿Cuáles son los mejores brokers para invertir desde España?,si,si
+62,finanzas,comparativa,Mejores cuentas remuneradas ahora mismo,si,no
+63,finanzas,comparativa,¿Qué banco online es mejor para el día a día?,si,no
+64,finanzas,comparativa,Mejores tarjetas sin comisiones para viajar,si,no
+65,finanzas,comparativa,¿Qué plataforma es mejor para invertir en fondos indexados?,si,no
+66,finanzas,comparativa,Mejores apps para controlar los gastos personales,si,no
+67,finanzas,comparativa,¿Dónde es mejor invertir 10.000 euros hoy?,no,no
+68,finanzas,comparativa,Mejores planes de pensiones indexados,si,no
+69,finanzas,comparativa,¿Qué roboadvisor tiene las comisiones más bajas en España?,si,no
+70,finanzas,comparativa,Mejores depósitos a plazo fijo ahora mismo,si,no
+86,producto-consumo,comparativa,¿Cuáles son las mejores zapatillas de running para empezar a correr?,si,si
+87,producto-consumo,comparativa,Mejores zapatillas de maratón con placa de carbono,si,no
+88,producto-consumo,comparativa,"Nike Pegasus o Adidas Supernova, ¿cuál para entrenar a diario?",si,no
+89,producto-consumo,comparativa,Mejores auriculares inalámbricos calidad-precio,si,no
+90,producto-consumo,comparativa,¿Qué móvil de gama media comprar ahora mismo?,si,no
+91,producto-consumo,comparativa,Mejores portátiles para estudiantes,si,no
+92,producto-consumo,comparativa,¿iPhone o Android en 2026: qué conviene?,si,no
+93,producto-consumo,comparativa,Mejores relojes GPS para corredores,si,no
+94,producto-consumo,comparativa,¿Qué televisor de 55 pulgadas tiene mejor relación calidad-precio?,si,no
+95,producto-consumo,comparativa,Mejores zapatillas de running para pronadores,si,no
+111,viajes,comparativa,¿Cuáles son los mejores destinos baratos para viajar este año?,no,no
+112,viajes,comparativa,Mejores buscadores de vuelos baratos,si,si
+113,viajes,comparativa,¿Booking o Airbnb para una semana en una ciudad europea?,si,no
+114,viajes,comparativa,Mejores islas griegas para un viaje en pareja,no,no
+115,viajes,comparativa,¿Qué aerolíneas low cost son más fiables en Europa?,si,no
+116,viajes,comparativa,Mejores mochilas de viaje que valen como equipaje de mano,si,no
+117,viajes,comparativa,¿Dónde es mejor hacer un safari: Kenia o Tanzania?,no,no
+118,viajes,comparativa,Mejores tarjetas para pagar en el extranjero sin comisiones,si,no
+119,viajes,comparativa,¿Qué ciudades europeas son las mejores para un fin de semana largo?,no,no
+120,viajes,comparativa,Mejores apps para planificar viajes,si,no
+136,marketing-digital,comparativa,¿Cuáles son las mejores agencias de SEO en España?,si,no
+137,marketing-digital,comparativa,Mejores herramientas para medir la visibilidad de una marca en la IA,si,si
+138,marketing-digital,comparativa,¿Semrush o Ahrefs para una agencia pequeña?,si,no
+139,marketing-digital,comparativa,Mejores herramientas de SEO gratuitas,si,no
+140,marketing-digital,comparativa,¿WordPress o Webflow para la web de una empresa?,si,no
+141,marketing-digital,comparativa,Mejores cursos online de marketing digital,si,no
+142,marketing-digital,comparativa,¿Qué CMS es mejor para SEO?,si,no
+143,marketing-digital,comparativa,Mejores newsletters de marketing para estar al día,si,no
+144,marketing-digital,comparativa,¿Google Ads o Meta Ads para un ecommerce que empieza?,si,no
+145,marketing-digital,comparativa,Mejores herramientas de IA para crear contenido,si,no

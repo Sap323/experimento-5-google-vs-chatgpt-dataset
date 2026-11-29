@@ -1,0 +1,1064 @@
+run_id,oleada,pair_id,orden,marca_tal_cual,marca_normalizada,dominio_oficial,tiene_dominio_oficial
+51ac46f5-e51c-4d91-b2d5-d42f4e65b906,1,11,1,HubSpot CRM,HubSpot,hubspot.com,True
+51ac46f5-e51c-4d91-b2d5-d42f4e65b906,1,11,2,Pipedrive,Pipedrive,pipedrive.com,True
+51ac46f5-e51c-4d91-b2d5-d42f4e65b906,1,11,3,Zoho CRM,Zoho CRM,zoho.com,True
+51ac46f5-e51c-4d91-b2d5-d42f4e65b906,1,11,4,Salesforce,Salesforce,salesforce.com,True
+51ac46f5-e51c-4d91-b2d5-d42f4e65b906,1,11,5,Freshsales (Freshworks),Freshsales,freshworks.com,True
+3ff6f3c3-ddbb-4ce0-bea5-8688f146b2ac,1,12,1,Brevo,Brevo,,False
+3ff6f3c3-ddbb-4ce0-bea5-8688f146b2ac,1,12,2,MailerLite,MailerLite,,False
+3ff6f3c3-ddbb-4ce0-bea5-8688f146b2ac,1,12,3,ActiveCampaign,ActiveCampaign,,False
+3ff6f3c3-ddbb-4ce0-bea5-8688f146b2ac,1,12,4,Mailchimp,Mailchimp,,False
+3ff6f3c3-ddbb-4ce0-bea5-8688f146b2ac,1,12,5,Klaviyo,Klaviyo,,False
+0035052f-8219-49ba-9469-061afea3f2b1,1,13,1,HubSpot,HubSpot,hubspot.com,True
+0035052f-8219-49ba-9469-061afea3f2b1,1,13,2,Salesforce,Salesforce,salesforce.com,True
+9e02899b-a3c8-4171-8522-06778bd73478,1,14,1,Mailchimp,Mailchimp,,False
+9e02899b-a3c8-4171-8522-06778bd73478,1,14,2,Klaviyo,Klaviyo,,False
+9e02899b-a3c8-4171-8522-06778bd73478,1,14,3,Shopify,Shopify,,False
+9e02899b-a3c8-4171-8522-06778bd73478,1,14,4,WooCommerce,WooCommerce,,False
+9e02899b-a3c8-4171-8522-06778bd73478,1,14,5,PrestaShop,PrestaShop,,False
+9e02899b-a3c8-4171-8522-06778bd73478,1,14,6,Omnisend,Omnisend,,False
+c777e9c4-6322-48a4-968b-93ba43010030,1,15,1,HubSpot CRM,HubSpot,hubspot.com,True
+c777e9c4-6322-48a4-968b-93ba43010030,1,15,2,Zoho CRM,Zoho CRM,zoho.com,True
+c777e9c4-6322-48a4-968b-93ba43010030,1,15,3,Bitrix24,Bitrix24,,False
+c777e9c4-6322-48a4-968b-93ba43010030,1,15,4,Freshsales CRM,Freshsales,freshworks.com,True
+c777e9c4-6322-48a4-968b-93ba43010030,1,15,5,EngageBay,EngageBay,,False
+907cdf27-82ca-4e95-8276-31187f232098,1,16,1,HubSpot,HubSpot,hubspot.com,True
+907cdf27-82ca-4e95-8276-31187f232098,1,16,2,Brevo,Brevo,,False
+907cdf27-82ca-4e95-8276-31187f232098,1,16,3,Pipedrive,Pipedrive,pipedrive.com,True
+907cdf27-82ca-4e95-8276-31187f232098,1,16,4,Zoho CRM,Zoho CRM,zoho.com,True
+907cdf27-82ca-4e95-8276-31187f232098,1,16,5,Freshsales,Freshsales,freshworks.com,True
+907cdf27-82ca-4e95-8276-31187f232098,1,16,6,ActiveCampaign,ActiveCampaign,,False
+907cdf27-82ca-4e95-8276-31187f232098,1,16,7,Bitrix24,Bitrix24,,False
+738ca210-26c0-417c-b049-253d61a9b04a,1,17,1,HubSpot Marketing Hub,HubSpot,hubspot.com,True
+738ca210-26c0-417c-b049-253d61a9b04a,1,17,2,Adobe Marketo Engage,Adobe Marketo Engage,,False
+738ca210-26c0-417c-b049-253d61a9b04a,1,17,3,Salesforce Marketing Cloud Account Engagement (antes Pardot),Salesforce,salesforce.com,True
+738ca210-26c0-417c-b049-253d61a9b04a,1,17,4,ActiveCampaign,ActiveCampaign,,False
+738ca210-26c0-417c-b049-253d61a9b04a,1,17,5,Brevo,Brevo,,False
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,1,Inmovilla,Inmovilla,,False
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,2,Witei,Witei,,False
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,3,HubSpot,HubSpot,hubspot.com,True
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,4,Pipedrive,Pipedrive,pipedrive.com,True
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,5,Zoho CRM,Zoho CRM,zoho.com,True
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,6,Salesforce,Salesforce,salesforce.com,True
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,7,Idealista,Idealista,,False
+4071be77-2a3f-489a-b481-1e95312ab578,1,18,8,Fotocasa,Fotocasa,,False
+4ddf2061-b38c-4566-8549-260128c97542,1,19,1,Trello,Trello,,False
+4ddf2061-b38c-4566-8549-260128c97542,1,19,2,Notion,Notion,,False
+4ddf2061-b38c-4566-8549-260128c97542,1,19,3,Forbes Advisor,Forbes Advisor,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,1,Beehiiv,Beehiiv,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,2,Kit,Semrush,semrush.com,True
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,3,Substack,Substack,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,4,Ghost,Ghost,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,5,Brevo,Brevo,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,6,MailerLite,MailerLite,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,7,Mailchimp,Mailchimp,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,8,Sasanova,Sasanova,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,9,TechRadar,TechRadar,techradar.com,True
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,10,The Verge,The Verge,,False
+021c2be8-c636-4ac8-81d1-febd52551b4c,1,20,11,Tajo,Tajo,,False
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,1,Headspace,Headspace,headspace.com,True
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,2,Calm,Calm,calm.com,True
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,3,Insight Timer,Insight Timer,insighttimer.com,True
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,4,Balance,Balance,balanceapp.com,True
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,5,Waking Up,Waking Up,,False
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,6,Petit BamBou,Petit BamBou,petitbambou.com,True
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,7,AnswersClarified,AnswersClarified,,False
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,8,Forbes Vetted,Forbes Vetted,,False
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,9,The Blog Timer,The Blog Timer,,False
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,10,Unstar,Unstar,,False
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,11,Reddit,Reddit,reddit.com,True
+21c49db4-dffb-45d1-9165-f6cf782cf37f,1,36,12,App Store,App Store,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,1,Garmin Vivoactive 5,Garmin Vivoactive 5,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,2,Garmin Venu 4,Garmin Venu 4,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,3,Polar Ignite 3,Polar Ignite 3,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,4,Samsung Galaxy Watch7,Samsung Galaxy Watch7,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,5,Huawei Watch Fit 5,Huawei Watch Fit 5,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,6,Garmin,Garmin,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,7,Polar,Polar,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,8,Apple Watch,Apple Watch,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,9,Xiaomi Redmi Watch 6,Xiaomi Redmi Watch 6,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,10,Decathlon,Decathlon,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,11,Mielectro,Mielectro,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,12,PcComponentes,PcComponentes,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,13,EL PAÍS,EL PAÍS,,False
+1be2754b-bac8-444e-8e5e-6808f71389e9,1,37,14,Comparativas,Comparativas,,False
+eb706f37-1d74-4345-b73b-3a22c788a668,1,38,1,Cochrane,Cochrane,,False
+eb706f37-1d74-4345-b73b-3a22c788a668,1,38,2,Nutrition Evidence Systematic Review,Nutrition Evidence Systematic Review,,False
+eb706f37-1d74-4345-b73b-3a22c788a668,1,38,3,keto,keto,,False
+eb706f37-1d74-4345-b73b-3a22c788a668,1,38,4,PMC,PMC,,False
+eb706f37-1d74-4345-b73b-3a22c788a668,1,38,5,PubMed,PubMed,,False
+eb706f37-1d74-4345-b73b-3a22c788a668,1,38,6,International society of sports nutrition position stand,International society of sports nutrition position stand,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,1,Bulk Pure Whey Protein,Bulk Pure Whey Protein,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,2,Bulk ES,Bulk ES,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,3,Optimum Nutrition Gold Standard Whey,Optimum Nutrition Gold Standard Whey,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,4,Decathlon,Decathlon,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,5,Myprotein Essential Whey Protein,Myprotein Essential Whey Protein,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,6,Myprotein España,Myprotein España,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,7,Quamtrax Whey Protein,Quamtrax Whey Protein,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,8,fuertesingym.com,fuertesingym.com,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,9,casagym.es,casagym.es,,False
+dc1bfc77-7730-4030-bce9-9ef437737baa,1,39,10,elconfidencialdigital.com,elconfidencialdigital.com,,False
+efc2adb5-1a0a-4999-a161-4971e980939e,1,40,1,Pilates,Pilates,,False
+efc2adb5-1a0a-4999-a161-4971e980939e,1,40,2,Cochrane,Cochrane,,False
+efc2adb5-1a0a-4999-a161-4971e980939e,1,40,3,Yoga,Yoga,,False
+efc2adb5-1a0a-4999-a161-4971e980939e,1,40,4,fisioterapeuta,fisioterapeuta,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,1,MyFitnessPal,MyFitnessPal,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,2,Cronometer,Cronometer,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,3,Yazio,Yazio,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,4,FatSecret,FatSecret,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,5,Lifesum,Lifesum,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,6,fitia.app,fitia.app,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,7,humanfuelguide.com,humanfuelguide.com,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,8,Google Play,Google Play,,False
+b9b7c9ba-1ab4-4e42-84f0-089eb696eb4d,1,41,9,Reddit,Reddit,reddit.com,True
+773d7111-a424-491e-9fdb-a23e2180a342,1,42,1,NeuroMotricidad,NeuroMotricidad,,False
+773d7111-a424-491e-9fdb-a23e2180a342,1,42,2,Suravitasan,Suravitasan,,False
+773d7111-a424-491e-9fdb-a23e2180a342,1,42,3,Tua Saude,Tua Saude,,False
+01f2a0f5-d3ef-49c6-b4d3-f84e7b97cc44,1,43,1,OCU,OCU,,False
+01f2a0f5-d3ef-49c6-b4d3-f84e7b97cc44,1,43,2,Maisons du Monde Marketplace ES,Maisons du Monde Marketplace ES,,False
+01f2a0f5-d3ef-49c6-b4d3-f84e7b97cc44,1,43,3,VITALIT,VITALIT,,False
+01f2a0f5-d3ef-49c6-b4d3-f84e7b97cc44,1,43,4,Leroy Merlin España,Leroy Merlin España,,False
+01f2a0f5-d3ef-49c6-b4d3-f84e7b97cc44,1,43,5,The White Stone,The White Stone,,False
+01f2a0f5-d3ef-49c6-b4d3-f84e7b97cc44,1,43,6,Colchón Lumbocare,Colchón Lumbocare,,False
+29bff3b7-20dd-40ba-aafa-7ffa95b13365,1,44,1,Mayo Clinic Press,Mayo Clinic Press,,False
+29bff3b7-20dd-40ba-aafa-7ffa95b13365,1,44,2,Cleveland Clinic,Cleveland Clinic,,False
+29bff3b7-20dd-40ba-aafa-7ffa95b13365,1,44,3,Cochrane,Cochrane,,False
+df8cdc3c-8009-4848-bbe8-18cbfda574af,1,45,1,PubMed Central (PMC),PubMed Central (PMC),,False
+df8cdc3c-8009-4848-bbe8-18cbfda574af,1,45,2,Springer,Springer,,False
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,1,Interactive Brokers (IBKR),Interactive Brokers,interactivebrokers.com,True
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,2,XTB,XTB,xtb.com,True
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,3,Trade Republic,Trade Republic,traderepublic.com,True
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,4,DEGIRO,DEGIRO,degiro.es,True
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,5,MyInvestor,MyInvestor,myinvestor.es,True
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,6,Rankia,Rankia,,False
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,7,Spainvestor,Spainvestor,,False
+1723770d-ea97-471a-b3bb-9cfcbe3e1fe1,1,61,8,CNMV,CNMV,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,1,Revolut,Revolut,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,2,Trade Republic,Trade Republic,traderepublic.com,True
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,3,Raisin,Raisin,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,4,Bankinter,Bankinter,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,5,Ibercaja,Ibercaja,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,6,B100,B100,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,7,Rankia,Rankia,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,8,helpmycash,helpmycash,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,9,javilinares.com,javilinares.com,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,10,lavanguardia.com,lavanguardia.com,,False
+02ee3064-6d6a-4a9b-9cb8-eddf0cc025f4,1,62,11,20minutos.es,20minutos.es,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,1,Openbank,Openbank,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,2,Help | My | Cash,Help | My | Cash,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,3,ING,ING,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,4,BBVA,BBVA,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,5,Rankia,Rankia,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,6,Revolut,Revolut,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,7,N26,N26,,False
+85d3ee72-b41f-41bf-b5f6-1ebacfdb93bf,1,63,8,HelpMyCash,HelpMyCash,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,1,Revolut,Revolut,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,2,N26,N26,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,3,Trade Republic,Trade Republic,traderepublic.com,True
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,4,imagin,imagin,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,5,Wise,Wise,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,6,as.com,as.com,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,7,HelpMyCash,HelpMyCash,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,8,sincomisiones.org,sincomisiones.org,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,9,elpais.com,elpais.com,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,10,kelisto.es,kelisto.es,,False
+8f4588ee-50ad-461b-bd46-1032e8da432e,1,64,11,rankia.com,rankia.com,,False
+2b48a313-db04-4d4a-a6ce-bf0323895ac2,1,65,1,MyInvestor,MyInvestor,myinvestor.es,True
+2b48a313-db04-4d4a-a6ce-bf0323895ac2,1,65,2,Indexa Capital,Indexa Capital,,False
+2b48a313-db04-4d4a-a6ce-bf0323895ac2,1,65,3,Trade Republic,Trade Republic,traderepublic.com,True
+1de2f8d0-eb70-40f4-ae06-d0046d4a2c57,1,66,1,Fintonic,Fintonic,,False
+1de2f8d0-eb70-40f4-ae06-d0046d4a2c57,1,66,2,Wallet by BudgetBakers,Wallet by BudgetBakers,,False
+1de2f8d0-eb70-40f4-ae06-d0046d4a2c57,1,66,3,YNAB (You Need A Budget),YNAB (You Need A Budget),,False
+1de2f8d0-eb70-40f4-ae06-d0046d4a2c57,1,66,4,Monefy,Monefy,,False
+1de2f8d0-eb70-40f4-ae06-d0046d4a2c57,1,66,5,Money Manager,Money Manager,,False
+1de2f8d0-eb70-40f4-ae06-d0046d4a2c57,1,66,6,Spendee,Spendee,,False
+853b61d1-9f72-45da-b218-e860ad5e34c5,1,68,1,Indexa Capital,Indexa Capital,,False
+853b61d1-9f72-45da-b218-e860ad5e34c5,1,68,2,MyInvestor,MyInvestor,myinvestor.es,True
+853b61d1-9f72-45da-b218-e860ad5e34c5,1,68,3,Finizens,Finizens,,False
+853b61d1-9f72-45da-b218-e860ad5e34c5,1,68,4,inbestMe,inbestMe,,False
+662889b0-4511-46a4-86e8-c3c2f1feb53a,1,69,1,MyInvestor,MyInvestor,myinvestor.es,True
+662889b0-4511-46a4-86e8-c3c2f1feb53a,1,69,2,Indexa Capital,Indexa Capital,,False
+662889b0-4511-46a4-86e8-c3c2f1feb53a,1,69,3,Finizens,Finizens,,False
+662889b0-4511-46a4-86e8-c3c2f1feb53a,1,69,4,inbestMe,inbestMe,,False
+dabcb945-0763-4c33-9824-e06998cff1e2,1,70,1,Younited,Younited,,False
+dabcb945-0763-4c33-9824-e06998cff1e2,1,70,2,Deutsche Bank,Deutsche Bank,,False
+dabcb945-0763-4c33-9824-e06998cff1e2,1,70,3,Ferratum,Ferratum,,False
+dabcb945-0763-4c33-9824-e06998cff1e2,1,70,4,WiZink,WiZink,,False
+dabcb945-0763-4c33-9824-e06998cff1e2,1,70,5,MiraltaBank,MiraltaBank,,False
+dabcb945-0763-4c33-9824-e06998cff1e2,1,70,6,FACTO,FACTO,,False
+6aa43f0c-4a59-4125-8c91-5cba4842641d,1,86,1,Hoka,Hoka,,False
+6aa43f0c-4a59-4125-8c91-5cba4842641d,1,86,2,New Balance,Balance,balanceapp.com,True
+6aa43f0c-4a59-4125-8c91-5cba4842641d,1,86,3,ASICS,ASICS,asics.com,True
+6aa43f0c-4a59-4125-8c91-5cba4842641d,1,86,4,adidas,adidas,,False
+6aa43f0c-4a59-4125-8c91-5cba4842641d,1,86,5,Nike,Nike,nike.com,True
+6aa43f0c-4a59-4125-8c91-5cba4842641d,1,86,6,Puma,PUMA,puma.com,True
+75368769-1301-4b16-8f1f-02b1a8db9e1f,1,87,1,adidas,adidas,,False
+75368769-1301-4b16-8f1f-02b1a8db9e1f,1,87,2,Nike,Nike,nike.com,True
+75368769-1301-4b16-8f1f-02b1a8db9e1f,1,87,3,New Balance,Balance,balanceapp.com,True
+75368769-1301-4b16-8f1f-02b1a8db9e1f,1,87,4,Saucony,Saucony,,False
+75368769-1301-4b16-8f1f-02b1a8db9e1f,1,87,5,ASICS,ASICS,asics.com,True
+75368769-1301-4b16-8f1f-02b1a8db9e1f,1,87,6,Puma,PUMA,puma.com,True
+79ea71da-7374-4e50-9ac1-4d6d7bfbb2e2,1,88,1,adidas Supernova,adidas Supernova,,False
+79ea71da-7374-4e50-9ac1-4d6d7bfbb2e2,1,88,2,Supernova Rise,Supernova Rise,,False
+79ea71da-7374-4e50-9ac1-4d6d7bfbb2e2,1,88,3,Nike Pegasus,Nike,nike.com,True
+10cd0bba-180e-4df8-9309-c75be120dbcf,1,89,1,Xiaomi Redmi Buds 6,Xiaomi Redmi Buds 6,,False
+10cd0bba-180e-4df8-9309-c75be120dbcf,1,89,2,Sony WF-C510,Sony WF-C510,,False
+10cd0bba-180e-4df8-9309-c75be120dbcf,1,89,3,Anker Soundcore Liberty 5,Anker Soundcore Liberty 5,,False
+10cd0bba-180e-4df8-9309-c75be120dbcf,1,89,4,Anker Soundcore Q20i,Anker Soundcore Q20i,,False
+10cd0bba-180e-4df8-9309-c75be120dbcf,1,89,5,Soundcore Liberty 5,Soundcore Liberty 5,,False
+10cd0bba-180e-4df8-9309-c75be120dbcf,1,89,6,Soundcore Q20i,Soundcore Q20i,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,1,Google Pixel 9a 5G,Google Pixel 9a 5G,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,2,Xiaomi Redmi Note 15,Xiaomi Redmi Note 15,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,3,POCO X7 Pro,POCO X7 Pro,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,4,Samsung Galaxy A57 5G,Samsung Galaxy A57 5G,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,5,Samsung Galaxy A57,Samsung Galaxy A57,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,6,Redmi Note 15,Redmi Note 15,,False
+f2d2464b-4cf2-40ce-98d6-790d0aa342d5,1,90,7,Motorola Edge 60,Motorola Edge 60,,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,1,HP OmniBook 3,HP OmniBook 3,,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,2,ASUS Vivobook 15 F1504VA-BQ267W,ASUS Vivobook 15 F1504VA-BQ267W,,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,3,"Apple MacBook Neo 13""","Apple MacBook Neo 13""",,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,4,Lenovo V15 G6,Lenovo V15 G6,,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,5,ASUS Vivobook,ASUS Vivobook,,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,6,HP OmniBook,HP OmniBook,,False
+c034527c-28ba-4114-a9d1-43adcaf6aaa1,1,91,7,MacBook,MacBook,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,1,iPhone,iPhone,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,2,Android,Android,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,3,Google Pixel,Google Pixel,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,4,Samsung Galaxy,Samsung Galaxy,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,5,OnePlus,OnePlus,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,6,Nothing,Nothing,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,7,Xiaomi,Xiaomi,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,8,Apple Watch,Apple Watch,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,9,Mac,Mac,,False
+9aca88ec-c75b-4ba0-bdd2-d1271869c336,1,92,10,iPad,iPad,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,1,Garmin Forerunner 165 Music,Garmin Forerunner 165 Music,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,2,Garmin Forerunner 265S,Garmin Forerunner 265S,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,3,Coros Pace 4 GPS,Coros Pace 4 GPS,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,4,Garmin Fenix 8 AMOLED,Garmin Fenix 8 AMOLED,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,5,Polar Pacer,Polar Pacer,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,6,Coros Pace 4,Coros Pace 4,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,7,Pace 3,Pace 3,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,8,Garmin Forerunner 265,Garmin Forerunner 265,,False
+a260befe-34f5-4672-aa79-33c323f0dcf2,1,93,9,Garmin Forerunner 165,Garmin Forerunner 165,,False
+3bdeaf59-6484-4651-b2a2-b45d870e33e4,1,94,1,TCL Televisor Smart TV QLED 4 | K,TCL Televisor Smart TV QLED 4 | K,,False
+3bdeaf59-6484-4651-b2a2-b45d870e33e4,1,94,2,Xiaomi Mini | LED S Pro 2026 4 | K Ultra HD,Xiaomi Mini | LED S Pro 2026 4 | K Ultra HD,,False
+3bdeaf59-6484-4651-b2a2-b45d870e33e4,1,94,3,"LG OLED evo AI C5 55""","LG OLED evo AI C5 55""",,False
+3bdeaf59-6484-4651-b2a2-b45d870e33e4,1,94,4,TCL QLED 4 | K,TCL QLED 4 | K,,False
+3bdeaf59-6484-4651-b2a2-b45d870e33e4,1,94,5,Xiaomi Mini | LED S Pro,Xiaomi Mini | LED S Pro,,False
+3bdeaf59-6484-4651-b2a2-b45d870e33e4,1,94,6,LG OLED C5,LG OLED C5,,False
+2e32b80a-ce70-4e94-97ec-342a045202d3,1,95,1,Brooks Adrenaline GTS 25,Brooks,brooksrunning.com,True
+2e32b80a-ce70-4e94-97ec-342a045202d3,1,95,2,Hoka Arahi 8,Hoka Arahi 8,,False
+2e32b80a-ce70-4e94-97ec-342a045202d3,1,95,3,New Balance Fresh Foam X 860 v15,Balance,balanceapp.com,True
+2e32b80a-ce70-4e94-97ec-342a045202d3,1,95,4,Nike Structure 26,Nike,nike.com,True
+8b8b79f4-fbc2-48c7-8068-58e38520de0b,1,112,1,Google Flights,Google Flights,,False
+8b8b79f4-fbc2-48c7-8068-58e38520de0b,1,112,2,Skyscanner,Skyscanner,skyscanner.es,True
+8b8b79f4-fbc2-48c7-8068-58e38520de0b,1,112,3,Kayak,KAYAK,kayak.es,True
+8b8b79f4-fbc2-48c7-8068-58e38520de0b,1,112,4,Momondo,Momondo,,False
+8b8b79f4-fbc2-48c7-8068-58e38520de0b,1,112,5,Kiwi.com,Kiwi.com,kiwi.com,True
+6dc1f608-44a2-4806-9d4f-995560b0c01a,1,113,1,Airbnb,Airbnb,,False
+6dc1f608-44a2-4806-9d4f-995560b0c01a,1,113,2,Booking,Booking,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,1,easyJet,easyJet,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,2,Ryanair,Ryanair,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,3,Jet2,Jet2,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,4,Norwegian Air Shuttle,Norwegian Air Shuttle,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,5,Volotea,Volotea,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,6,Wizz Air,Wizz Air,,False
+95606ce4-7d2c-4ef1-b32e-5eef812dc481,1,115,7,Vueling,Vueling,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,1,Forclaz Travel 500 Organizer 40 | L,Forclaz Travel 500 Organizer 40 | L,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,2,Osprey Farpoint 40,Osprey Farpoint 40,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,3,Osprey Daylite Travel Pack 35,Osprey Daylite Travel Pack 35,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,4,Cotopaxi Allpa 35 | L,Cotopaxi Allpa 35 | L,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,5,Inateck Mochila de Viaje 40,Inateck Mochila de Viaje 40,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,6,Lekespring 35,Lekespring 35,,False
+fccd7b22-63e9-4c31-a779-3e6fad83bf1e,1,116,7,Misako Galaxon,Misako Galaxon,,False
+b2fe9a13-1c68-44ae-bfea-4bb843bbd57f,1,118,1,Revolut,Revolut,,False
+b2fe9a13-1c68-44ae-bfea-4bb843bbd57f,1,118,2,N26,N26,,False
+b2fe9a13-1c68-44ae-bfea-4bb843bbd57f,1,118,3,Wise,Wise,,False
+b2fe9a13-1c68-44ae-bfea-4bb843bbd57f,1,118,4,Imagin,Imagin,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,1,Wanderlog,Wanderlog,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,2,Skyscanner,Skyscanner,skyscanner.es,True
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,3,Kayak,KAYAK,kayak.es,True
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,4,Booking.com,Booking.com,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,5,Airbnb,Airbnb,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,6,Omio,Omio,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,7,Splitwise,Splitwise,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,8,TripIt,TripIt,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,9,Roadtrippers,Roadtrippers,,False
+025c4823-15aa-45c3-afe9-fe34fea9138b,1,120,10,Polarsteps,Polarsteps,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,1,BIGSEO Barcelona,BIGSEO Barcelona,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,2,NeoAttack,NeoAttack,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,3,Rodanet,Rodanet,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,4,Peter Lead,Peter Lead,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,5,Agencia SEO (Valencia),Agencia SEO (Valencia),,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,6,Dobuss,Dobuss,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,7,SeDigital - Agencia SEO Madrid,SeDigital - Agencia SEO Madrid,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,8,La Teva Web,La Teva Web,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,9,Human Level,Human Level,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,10,iSocialWeb,iSocialWeb,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,11,Internet República,Internet República,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,12,Flat 101,Flat 101,,False
+57908cc4-de9a-44fb-b52c-eff46b8db7a8,1,136,13,Wanatop,Wanatop,,False
+8f0c5514-e82f-4554-945e-9611fe2344cd,1,137,1,Profound,Profound,tryprofound.com,True
+8f0c5514-e82f-4554-945e-9611fe2344cd,1,137,2,Otterly.ai,Otterly.ai,,False
+8f0c5514-e82f-4554-945e-9611fe2344cd,1,137,3,HubSpot AEO,HubSpot,hubspot.com,True
+8f0c5514-e82f-4554-945e-9611fe2344cd,1,137,4,Ahrefs AI Visibility Checker,Ahrefs,ahrefs.com,True
+8f0c5514-e82f-4554-945e-9611fe2344cd,1,137,5,Trakkr,Trakkr,,False
+8f0c5514-e82f-4554-945e-9611fe2344cd,1,137,6,Lumos,Lumos,,False
+7298e8a0-7d32-4702-a3b7-9d73166c1051,1,138,1,Semrush,Semrush,semrush.com,True
+7298e8a0-7d32-4702-a3b7-9d73166c1051,1,138,2,Ahrefs,Ahrefs,ahrefs.com,True
+7298e8a0-7d32-4702-a3b7-9d73166c1051,1,138,3,SE Ranking,SE Ranking,,False
+b52d917c-9370-4afc-98d9-b4948a990391,1,139,1,Ahrefs Free Tools,Ahrefs,ahrefs.com,True
+b52d917c-9370-4afc-98d9-b4948a990391,1,139,2,Screaming Frog SEO Spider,Screaming Frog SEO Spider,,False
+b52d917c-9370-4afc-98d9-b4948a990391,1,139,3,AnswerThePublic,AnswerThePublic,,False
+b52d917c-9370-4afc-98d9-b4948a990391,1,139,4,Ubersuggest,Ubersuggest,,False
+b52d917c-9370-4afc-98d9-b4948a990391,1,139,5,SEO Minion,SEO Minion,,False
+c7a49049-7aff-4f4f-9cd9-0b64b824ffac,1,140,1,Webflow,Webflow,,False
+c7a49049-7aff-4f4f-9cd9-0b64b824ffac,1,140,2,WooCommerce,WooCommerce,,False
+c7a49049-7aff-4f4f-9cd9-0b64b824ffac,1,140,3,WordPress,WordPress,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,1,WordPress,WordPress,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,2,Rank Math,Rank Math,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,3,Webflow,Webflow,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,4,Yoast SEO,Yoast SEO,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,5,Shopify,Shopify,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,6,Drupal,Drupal,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,7,Ghost,Ghost,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,8,Wix,Wix,,False
+a7081b99-dda8-49aa-9225-c71395dcd004,1,141,9,Squarespace,Squarespace,,False
+7b250ad0-5d85-4588-af47-a29b8df99661,1,142,1,Coursera,Coursera,,False
+7b250ad0-5d85-4588-af47-a29b8df99661,1,142,2,HubSpot Academy,HubSpot,hubspot.com,True
+7b250ad0-5d85-4588-af47-a29b8df99661,1,142,3,Meta Blueprint,Meta Blueprint,,False
+7b250ad0-5d85-4588-af47-a29b8df99661,1,142,4,Semrush Academy,Semrush,semrush.com,True
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,1,Marketing Brew,Marketing Brew,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,2,Stacked Marketer,Stacked Marketer,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,3,Demand Curve,Demand Curve,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,4,MKT1 Newsletter,MKT1 Newsletter,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,5,Everyone Hates Marketers,Everyone Hates Marketers,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,6,Marketing Examples,Marketing Examples,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,7,Ann Handley Newsletter,Ann Handley Newsletter,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,8,Copywriting Course,Copywriting Course,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,9,Ahrefs Digest,Ahrefs,ahrefs.com,True
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,10,Backlinko,Backlinko,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,11,The Rundown AI,The Rundown AI,,False
+8b7bf99a-4006-4874-8e26-c11895e860e2,1,143,12,Superhuman AI,Superhuman AI,,False
+1cb74f21-a272-400f-b3a8-7f93f42b2882,1,144,1,Google Ads,Google Ads,,False
+1cb74f21-a272-400f-b3a8-7f93f42b2882,1,144,2,Meta Ads,Meta Ads,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,1,ChatGPT,ChatGPT,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,2,Claude,Claude,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,3,Gemini,Gemini,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,4,Canva AI (Magic Studio),Canva AI (Magic Studio),,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,5,Midjourney,Midjourney,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,6,Runway,Runway,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,7,Sora,Sora,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,8,ElevenLabs,ElevenLabs,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,9,Perplexity,Perplexity,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,10,Gamma,Gamma,,False
+c2bd6c3d-3ce8-4c6d-9858-d283d9dc739e,1,145,11,Canva AI,Canva AI,,False
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,1,HubSpot,HubSpot,hubspot.com,True
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,2,Pipedrive,Pipedrive,pipedrive.com,True
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,3,Zoho CRM,Zoho CRM,zoho.com,True
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,4,Freshsales,Freshsales,freshworks.com,True
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,5,monday CRM,monday CRM,,False
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,6,Salesforce,Salesforce,salesforce.com,True
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,7,Holded,Holded,,False
+0057b36c-df6d-464d-a35d-9b96df15ccd2,2,11,8,Sage,Sage,,False
+a7a22fd3-62c2-4c94-975a-c5453337d8b9,2,12,1,Brevo,Brevo,brevo.com,True
+a7a22fd3-62c2-4c94-975a-c5453337d8b9,2,12,2,MailerLite,MailerLite,mailerlite.com,True
+a7a22fd3-62c2-4c94-975a-c5453337d8b9,2,12,3,Mailchimp,Mailchimp,mailchimp.com,True
+a7a22fd3-62c2-4c94-975a-c5453337d8b9,2,12,4,ActiveCampaign,ActiveCampaign,activecampaign.com,True
+a7a22fd3-62c2-4c94-975a-c5453337d8b9,2,12,5,Kit,Kit,,False
+a7a22fd3-62c2-4c94-975a-c5453337d8b9,2,12,6,Omnisend,Omnisend,omnisend.com,True
+e98c118c-9ace-4f3c-8513-424a2f973e5d,2,13,1,HubSpot,HubSpot,hubspot.com,True
+e98c118c-9ace-4f3c-8513-424a2f973e5d,2,13,2,Salesforce,Salesforce,salesforce.com,True
+597fbac9-7303-4e86-a6a8-f27a3b1109bb,2,14,1,Klaviyo,Klaviyo,klaviyo.com,True
+597fbac9-7303-4e86-a6a8-f27a3b1109bb,2,14,2,Mailchimp,Mailchimp,mailchimp.com,True
+597fbac9-7303-4e86-a6a8-f27a3b1109bb,2,14,3,Shopify,Shopify,shopify.com,True
+597fbac9-7303-4e86-a6a8-f27a3b1109bb,2,14,4,WooCommerce,WooCommerce,woocommerce.com,True
+597fbac9-7303-4e86-a6a8-f27a3b1109bb,2,14,5,Prestashop,PrestaShop,prestashop.com,True
+70344085-e26e-48d0-94a0-5569542d35dc,2,15,1,HubSpot,HubSpot,hubspot.com,True
+70344085-e26e-48d0-94a0-5569542d35dc,2,15,2,Zoho CRM,Zoho CRM,zoho.com,True
+70344085-e26e-48d0-94a0-5569542d35dc,2,15,3,Bitrix24,Bitrix24,bitrix24.es,True
+70344085-e26e-48d0-94a0-5569542d35dc,2,15,4,Freshsales,Freshsales,freshworks.com,True
+70344085-e26e-48d0-94a0-5569542d35dc,2,15,5,EngageBay,EngageBay,engagebay.com,True
+70344085-e26e-48d0-94a0-5569542d35dc,2,15,6,Odoo CRM,Odoo CRM,,False
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,1,Brevo,Brevo,brevo.com,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,2,Zoho CRM,Zoho CRM,zoho.com,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,3,Pipedrive,Pipedrive,pipedrive.com,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,4,ActiveCampaign,ActiveCampaign,activecampaign.com,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,5,Freshsales,Freshsales,freshworks.com,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,6,Bitrix24,Bitrix24,bitrix24.es,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,7,HubSpot,HubSpot,hubspot.com,True
+973ef42c-030b-4b70-a7fb-b70fe6e15a09,2,16,8,Zoho One,Zoho One,,False
+9464aed1-40af-41c5-936c-9699263fef5c,2,17,1,HubSpot,HubSpot,hubspot.com,True
+9464aed1-40af-41c5-936c-9699263fef5c,2,17,2,Adobe Marketo Engage,Adobe Marketo,adobe.com,True
+9464aed1-40af-41c5-936c-9699263fef5c,2,17,3,Salesforce Marketing Cloud Account Engagement (Pardot),Salesforce,salesforce.com,True
+9464aed1-40af-41c5-936c-9699263fef5c,2,17,4,ActiveCampaign,ActiveCampaign,activecampaign.com,True
+9464aed1-40af-41c5-936c-9699263fef5c,2,17,5,Customer.io,Customer.io,,False
+9464aed1-40af-41c5-936c-9699263fef5c,2,17,6,Brevo,Brevo,brevo.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,1,HubSpot,HubSpot,hubspot.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,2,Pipedrive,Pipedrive,pipedrive.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,3,Inmovilla,Inmovilla,inmovilla.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,4,Witei,Witei,witei.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,5,Zoho CRM,Zoho CRM,zoho.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,6,Salesforce,Salesforce,salesforce.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,7,Idealista,Idealista,idealista.com,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,8,Fotocasa,Fotocasa,fotocasa.es,True
+f0f12970-2b51-4bae-8bd5-4abcfaf9dfc5,2,18,9,Habitaclia,Habitaclia,,False
+6fc79a13-01a3-459a-9c12-c52e79ce94f1,2,19,1,Trello,Trello,trello.com,True
+6fc79a13-01a3-459a-9c12-c52e79ce94f1,2,19,2,Notion,Notion,notion.so,True
+6fc79a13-01a3-459a-9c12-c52e79ce94f1,2,19,3,Forbes Advisor,Forbes,forbes.com,True
+6fc79a13-01a3-459a-9c12-c52e79ce94f1,2,19,4,Atlassian Support,AS,as.com,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,1,Beehiiv,Beehiiv,beehiiv.com,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,2,Kit,Kit,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,3,Substack,Substack,substack.com,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,4,Mailchimp,Mailchimp,mailchimp.com,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,5,Ghost,Ghost,ghost.org,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,6,Reuters,Reuters,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,7,The Verge,The Verge,theverge.com,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,8,Moosend,Moosend,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,9,Spacebar Studios,Spacebar Studios,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,10,EmailToolTester,EmailToolTester,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,11,WSJ,WSJ,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,12,Sequenzy,Sequenzy,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,13,Knockedupmoney,Knockedupmoney,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,14,Saascompared,AS,as.com,True
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,15,Businessinsider,Businessinsider,,False
+d5f517af-19fa-493f-b8f8-c6bdcdaf010d,2,20,16,Clarityaudience,Clarityaudience,,False
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,1,Headspace,Headspace,headspace.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,2,Calm,Calm,calm.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,3,Insight Timer,Insight Timer,insighttimer.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,4,Balance,Balance,balanceapp.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,5,Petit BamBou,Petit BamBou,petitbambou.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,6,Waking Up,Waking Up,wakingup.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,7,AnswersClarified,AnswersClarified,,False
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,8,Unstar,Unstar,,False
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,9,Routinebase,AS,as.com,True
+0c7a7fb2-cd10-4855-ad2f-ee790b021e9f,2,36,10,The Blog Timer,The Blog Timer,,False
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,1,Polar,Polar,polar.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,2,Huawei,Huawei,huawei.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,3,Samsung,Samsung,samsung.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,4,OnePlus,OnePlus,oneplus.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,5,Garmin,Garmin,garmin.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,6,COROS,Coros,coros.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,7,Apple,Apple,apple.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,8,Decathlon,Decathlon,decathlon.es,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,9,El País,El País,elpais.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,10,GPS Sports,GPS Sports,,False
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,11,Mielectro,Mielectro,mielectro.es,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,12,Phone House,Phone House,,False
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,13,Xiaomi,Xiaomi,xiaomi.com,True
+5ef2121e-c23c-4517-b4d9-dae52ef99e58,2,37,14,Orange,Orange,,False
+88bd9f6d-8009-434d-aaba-6560a9ae4158,2,38,1,Cochrane,Cochrane,cochrane.org,True
+88bd9f6d-8009-434d-aaba-6560a9ae4158,2,38,2,NCBI Bookshelf,NCBI Bookshelf,,False
+88bd9f6d-8009-434d-aaba-6560a9ae4158,2,38,3,Healthline,Healthline,,False
+88bd9f6d-8009-434d-aaba-6560a9ae4158,2,38,4,International society of sports nutrition position stand,International society of sports nutrition position stand,,False
+88bd9f6d-8009-434d-aaba-6560a9ae4158,2,38,5,PMC,PubMed,ncbi.nlm.nih.gov,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,1,Bulk Pure Whey Protein,Bulk,bulk.com,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,2,Impact Whey Protein,Impact Whey Protein,,False
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,3,MyProtein,Myprotein,myprotein.es,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,4,Optimum Nutrition Gold Standard 100% Whey,Optimum Nutrition,optimumnutrition.com,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,5,Decathlon,Decathlon,decathlon.es,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,6,BurnLab,BurnLab,,False
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,7,fuertesingym,fuertesingym.com,fuertesingym.com,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,8,casagym,Casagym,casagym.es,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,9,vitaranking,ING,ing.es,True
+cd990c6d-bbac-48e9-a243-47b5d1eec52d,2,39,10,Sportalice,Sportalice,,False
+9557aedc-a185-4a49-98b9-b76317cef659,2,40,1,Cochrane,Cochrane,cochrane.org,True
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,1,MyFitnessPal,MyFitnessPal,myfitnesspal.com,True
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,2,Cronometer,Cronometer,cronometer.com,True
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,3,Yazio,Yazio,yazio.com,True
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,4,FatSecret,FatSecret,fatsecret.es,True
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,5,Lose It!,Lose It!,,False
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,6,Nutrola,Nutrola,,False
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,7,Diario en positivo,Diario en positivo,,False
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,8,Humanfuelguide,humanfuelguide.com,humanfuelguide.com,True
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,9,Google Play,Google,,False
+dce28838-519c-4cbe-a0a8-d8d37081d981,2,41,10,Reddit,Reddit,reddit.com,True
+6d7224cf-7a14-4a77-92e2-05b534890996,2,42,1,Bisglicinato,Bisglicinato,,False
+6d7224cf-7a14-4a77-92e2-05b534890996,2,42,2,Citrato,Citrato,,False
+6d7224cf-7a14-4a77-92e2-05b534890996,2,42,3,Óxido de magnesio,Óxido de magnesio,,False
+6d7224cf-7a14-4a77-92e2-05b534890996,2,42,4,L-treonato,L-treonato,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,1,Emma Hybrid,Emma Hybrid,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,2,Colchón Viscoelástico Medical Dorsal Muelles Ensacados,Colchón Viscoelástico Medical Dorsal Muelles Ensacados,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,3,VITALIT Vitalmemo Back,VITALIT,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,4,Colchón Muelles Ensacados y Visco 25 cm,Colchón Muelles Ensacados y Visco 25 cm,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,5,Colchón Deluxe Ortopédico Muelles Ensacados,Colchón Deluxe Ortopédico Muelles Ensacados,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,6,The White Stone Muelles Ensacados y Viscoelástica,The White Stone,,False
+915ef095-cf7c-4575-ae17-9d7cc8defc52,2,43,7,Colchón Viscoelástico Alta Gama 30 cm,Colchón Viscoelástico Alta Gama 30 cm,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,1,Creatina monohidrato,Creatina monohidrato,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,2,Cafeína,Cafeína,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,3,Proteína (suplemento),Proteína (suplemento),,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,4,Beta-alanina,Beta-alanina,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,5,Bicarbonato sódico,Bicarbonato sódico,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,6,Nitratos (zumo de remolacha),Nitratos (zumo de remolacha),,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,7,HMB,HMB,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,8,Citrulina malato,Citrulina malato,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,9,Electrolitos,Electrolitos,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,10,BCAA,BCAA,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,11,Glutamina,Glutamina,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,12,Tribulus terrestris,Tribulus terrestris,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,13,Testosterone boosters,Testosterone boosters,,False
+58bad8d8-2747-46d1-80c8-cb0a87c2c4b2,2,45,14,Quemagrasas,AS,as.com,True
+25baea8a-465d-4219-9a9c-d7605be22f3b,2,61,1,Interactive Brokers,Interactive Brokers,interactivebrokers.com,True
+25baea8a-465d-4219-9a9c-d7605be22f3b,2,61,2,Trade Republic,Trade Republic,traderepublic.com,True
+25baea8a-465d-4219-9a9c-d7605be22f3b,2,61,3,DEGIRO,DEGIRO,degiro.es,True
+25baea8a-465d-4219-9a9c-d7605be22f3b,2,61,4,MyInvestor,MyInvestor,myinvestor.es,True
+25baea8a-465d-4219-9a9c-d7605be22f3b,2,61,5,XTB,XTB,xtb.com,True
+29cbdfd2-3e59-4bfa-8ed1-ccce730a8972,2,62,1,Revolut,Revolut,revolut.com,True
+29cbdfd2-3e59-4bfa-8ed1-ccce730a8972,2,62,2,Trade Republic,Trade Republic,traderepublic.com,True
+29cbdfd2-3e59-4bfa-8ed1-ccce730a8972,2,62,3,Openbank,Openbank,openbank.es,True
+29cbdfd2-3e59-4bfa-8ed1-ccce730a8972,2,62,4,Bankinter Cuenta Digital,Bankinter,bankinter.com,True
+29cbdfd2-3e59-4bfa-8ed1-ccce730a8972,2,62,5,Sabadell Cuenta Online,Sabadell Cuenta Online,,False
+29cbdfd2-3e59-4bfa-8ed1-ccce730a8972,2,62,6,Ibercaja,Ibercaja,ibercaja.es,True
+a07929c7-91d5-4cda-8a74-02e02bd25009,2,63,1,Openbank,Openbank,openbank.es,True
+a07929c7-91d5-4cda-8a74-02e02bd25009,2,63,2,ING,ING,ing.es,True
+a07929c7-91d5-4cda-8a74-02e02bd25009,2,63,3,BBVA,BBVA,bbva.es,True
+a07929c7-91d5-4cda-8a74-02e02bd25009,2,63,4,Revolut,Revolut,revolut.com,True
+a07929c7-91d5-4cda-8a74-02e02bd25009,2,63,5,N26,N26,n26.com,True
+d93b4bdb-6e25-48fb-9da5-a0a36746124c,2,64,1,Revolut,Revolut,revolut.com,True
+d93b4bdb-6e25-48fb-9da5-a0a36746124c,2,64,2,N26,N26,n26.com,True
+d93b4bdb-6e25-48fb-9da5-a0a36746124c,2,64,3,Wise,Wise,wise.com,True
+d93b4bdb-6e25-48fb-9da5-a0a36746124c,2,64,4,Trade Republic,Trade Republic,traderepublic.com,True
+d93b4bdb-6e25-48fb-9da5-a0a36746124c,2,64,5,imagin,imagin,imagin.com,True
+acdd8a5d-7a17-4e41-b613-6def147c3302,2,65,1,MyInvestor,MyInvestor,myinvestor.es,True
+acdd8a5d-7a17-4e41-b613-6def147c3302,2,65,2,Indexa Capital,Indexa Capital,indexacapital.com,True
+acdd8a5d-7a17-4e41-b613-6def147c3302,2,65,3,Trade Republic,Trade Republic,traderepublic.com,True
+acdd8a5d-7a17-4e41-b613-6def147c3302,2,65,4,EBN Banco,EBN Banco,,False
+acdd8a5d-7a17-4e41-b613-6def147c3302,2,65,5,Renta 4,Renta 4,,False
+de529cb3-d976-4316-b061-4681841ed5d4,2,66,1,Fintonic,Fintonic,fintonic.com,True
+de529cb3-d976-4316-b061-4681841ed5d4,2,66,2,YNAB (You Need A Budget),YNAB,ynab.com,True
+de529cb3-d976-4316-b061-4681841ed5d4,2,66,3,Wallet (BudgetBakers),BudgetBakers,budgetbakers.com,True
+de529cb3-d976-4316-b061-4681841ed5d4,2,66,4,Money Manager,Money Manager,,False
+de529cb3-d976-4316-b061-4681841ed5d4,2,66,5,Monefy,Monefy,,False
+de529cb3-d976-4316-b061-4681841ed5d4,2,66,6,Spendee,Spendee,spendee.com,True
+15581ff5-2573-4538-b541-1776644962bb,2,67,1,MSCI World,MSCI World,,False
+15581ff5-2573-4538-b541-1776644962bb,2,67,2,FTSE All-World,FTSE All-World,,False
+15581ff5-2573-4538-b541-1776644962bb,2,67,3,OCU,OCU,ocu.org,True
+15581ff5-2573-4538-b541-1776644962bb,2,67,4,javilinares.com,Javi Linares,javilinares.com,True
+15581ff5-2573-4538-b541-1776644962bb,2,67,5,cincodias.elpais.com,El País,elpais.com,True
+9789aa11-7409-421a-9d0f-26318cc1bcb9,2,68,1,Indexa Capital,Indexa Capital,indexacapital.com,True
+9789aa11-7409-421a-9d0f-26318cc1bcb9,2,68,2,MyInvestor,MyInvestor,myinvestor.es,True
+9789aa11-7409-421a-9d0f-26318cc1bcb9,2,68,3,Finizens,Finizens,finizens.com,True
+9789aa11-7409-421a-9d0f-26318cc1bcb9,2,68,4,inbestMe,inbestMe,inbestme.com,True
+9789aa11-7409-421a-9d0f-26318cc1bcb9,2,68,5,Finect,Finect,,False
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,1,MyInvestor,MyInvestor,myinvestor.es,True
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,2,Indexa Capital,Indexa Capital,indexacapital.com,True
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,3,Finizens,Finizens,finizens.com,True
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,4,inbestMe,inbestMe,inbestme.com,True
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,5,carlosgalan.net,carlosgalan.net,,False
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,6,Finect,Finect,,False
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,7,cincodias.elpais.com,El País,elpais.com,True
+02591315-bc32-4bc4-9cf5-ceaed22091cf,2,69,8,fondosindexados.net,fondosindexados.net,,False
+a802551c-000e-4530-8131-ec230b7fd483,2,70,1,Deutsche Bank España,Deutsche Bank,deutsche-bank.es,True
+a802551c-000e-4530-8131-ec230b7fd483,2,70,2,Volkswagen Bank,Volkswagen Bank,,False
+a802551c-000e-4530-8131-ec230b7fd483,2,70,3,BFF Bank (Depósito Facto),FACTO,cuentafacto.es,True
+a802551c-000e-4530-8131-ec230b7fd483,2,70,4,Haitong Bank (vía Raisin),Raisin,raisin.es,True
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,1,Nike,Nike,nike.com,True
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,2,Brooks,Brooks,brooksrunning.com,True
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,3,ASICS,ASICS,asics.com,True
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,4,New Balance,Balance,balanceapp.com,True
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,5,adidas,adidas,adidas.es,True
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,6,Sportsdirect.es,Sportsdirect.es,,False
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,7,Amazon.es,Amazon.es,,False
+9660df3c-1753-4490-a4e7-fb8bc91b8374,2,86,8,RunRepeat,RunRepeat,,False
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,1,Nike,Nike,nike.com,True
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,2,adidas,adidas,adidas.es,True
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,3,ASICS,ASICS,asics.com,True
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,4,Saucony,Saucony,saucony.com,True
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,5,SportsShoes.com,SportsShoes.com,,False
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,6,BeUrbanRunning,ING,ing.es,True
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,7,Alssport,Alssport,,False
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,8,nencinisport.es,nencinisport.es,,False
+f89ce0a7-274b-45ab-abbe-6d775a858734,2,87,9,RunRepeat,RunRepeat,,False
+1089340f-4b7c-4cc3-841c-624dec458b77,2,88,1,Adidas,adidas,adidas.es,True
+1089340f-4b7c-4cc3-841c-624dec458b77,2,88,2,Nike,Nike,nike.com,True
+df94f66e-b0ef-4438-92ee-b109ec0efe9f,2,89,1,Xiaomi,Xiaomi,xiaomi.com,True
+df94f66e-b0ef-4438-92ee-b109ec0efe9f,2,89,2,Sony,Sony,sony.es,True
+df94f66e-b0ef-4438-92ee-b109ec0efe9f,2,89,3,Soundcore,Soundcore,soundcore.com,True
+df94f66e-b0ef-4438-92ee-b109ec0efe9f,2,89,4,Sennheiser,Sennheiser,,False
+df94f66e-b0ef-4438-92ee-b109ec0efe9f,2,89,5,AirPods,AirPods,,False
+0807b9a7-fcf6-4f03-82c2-6d6b2ff4391a,2,90,1,Motorola,Motorola,motorola.es,True
+0807b9a7-fcf6-4f03-82c2-6d6b2ff4391a,2,90,2,Xiaomi,Xiaomi,xiaomi.com,True
+0807b9a7-fcf6-4f03-82c2-6d6b2ff4391a,2,90,3,Google,Google,,False
+0807b9a7-fcf6-4f03-82c2-6d6b2ff4391a,2,90,4,Samsung,Samsung,samsung.com,True
+0807b9a7-fcf6-4f03-82c2-6d6b2ff4391a,2,90,5,POCO,POCO,,False
+f081959f-8e80-4189-8961-452b269a2a60,2,91,1,HP,HP,hp.com,True
+f081959f-8e80-4189-8961-452b269a2a60,2,91,2,Lenovo,Lenovo,lenovo.com,True
+f081959f-8e80-4189-8961-452b269a2a60,2,91,3,Apple,Apple,apple.com,True
+d5d28722-050b-4945-887e-d87f2201a52d,2,92,1,iPhone,Apple,apple.com,True
+d5d28722-050b-4945-887e-d87f2201a52d,2,92,2,Android,Google,,False
+d5d28722-050b-4945-887e-d87f2201a52d,2,92,3,AirPods,AirPods,,False
+d5d28722-050b-4945-887e-d87f2201a52d,2,92,4,Samsung,Samsung,samsung.com,True
+d5d28722-050b-4945-887e-d87f2201a52d,2,92,5,OnePlus,OnePlus,oneplus.com,True
+d5d28722-050b-4945-887e-d87f2201a52d,2,92,6,Xiaomi,Xiaomi,xiaomi.com,True
+fdd9f054-ca74-4dc2-9664-6c67268d8345,2,93,1,Garmin,Garmin,garmin.com,True
+fdd9f054-ca74-4dc2-9664-6c67268d8345,2,93,2,Coros,Coros,coros.com,True
+fdd9f054-ca74-4dc2-9664-6c67268d8345,2,93,3,Suunto,Suunto,,False
+35d3d1bf-383e-4b34-8b92-594e3d270034,2,94,1,Xiaomi,Xiaomi,xiaomi.com,True
+35d3d1bf-383e-4b34-8b92-594e3d270034,2,94,2,Hisense,Hisense,,False
+35d3d1bf-383e-4b34-8b92-594e3d270034,2,94,3,LG,LG,lg.com,True
+35d3d1bf-383e-4b34-8b92-594e3d270034,2,94,4,TCL,TCL,tcl.com,True
+4a0914b1-0be1-4079-94bc-ab92f9581b13,2,95,1,Brooks,Brooks,brooksrunning.com,True
+4a0914b1-0be1-4079-94bc-ab92f9581b13,2,95,2,ASICS,ASICS,asics.com,True
+4a0914b1-0be1-4079-94bc-ab92f9581b13,2,95,3,New Balance,Balance,balanceapp.com,True
+4a0914b1-0be1-4079-94bc-ab92f9581b13,2,95,4,Saucony,Saucony,saucony.com,True
+4a0914b1-0be1-4079-94bc-ab92f9581b13,2,95,5,HOKA,Hoka,hoka.com,True
+57127b97-ff23-4a3d-a518-1acddd72ee8b,2,112,1,Google Flights,Google,,False
+57127b97-ff23-4a3d-a518-1acddd72ee8b,2,112,2,Skyscanner,Skyscanner,skyscanner.es,True
+57127b97-ff23-4a3d-a518-1acddd72ee8b,2,112,3,Kayak,KAYAK,kayak.es,True
+57127b97-ff23-4a3d-a518-1acddd72ee8b,2,112,4,Momondo,Momondo,momondo.es,True
+57127b97-ff23-4a3d-a518-1acddd72ee8b,2,112,5,Kiwi.com,Kiwi.com,kiwi.com,True
+216ba39e-4118-4b00-8268-23156b3713b9,2,113,1,Booking,Booking.com,booking.com,True
+216ba39e-4118-4b00-8268-23156b3713b9,2,113,2,Airbnb,Airbnb,airbnb.es,True
+b5a1ae3d-9412-4ad0-aa10-737d129afcad,2,114,1,Santorini,Santorini,,False
+b5a1ae3d-9412-4ad0-aa10-737d129afcad,2,114,2,Milos,Milos,,False
+b5a1ae3d-9412-4ad0-aa10-737d129afcad,2,114,3,Paros,Paros,,False
+b5a1ae3d-9412-4ad0-aa10-737d129afcad,2,114,4,Naxos,Naxos,,False
+b5a1ae3d-9412-4ad0-aa10-737d129afcad,2,114,5,Folegandros,Folegandros,,False
+b5a1ae3d-9412-4ad0-aa10-737d129afcad,2,114,6,Corfú,Corfú,,False
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,1,Ryanair,Ryanair,ryanair.com,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,2,easyJet,easyJet,easyjet.com,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,3,Jet2,Jet2,jet2.com,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,4,Norwegian,Norwegian,norwegian.com,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,5,Vueling,Vueling,vueling.com,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,6,Wizz Air,Wizz Air,wizzair.com,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,7,Eurowings,ING,ing.es,True
+b7b41b43-4186-4760-a46b-670a1dd72df4,2,115,8,Transavia,Transavia,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,1,American Tourister,American Tourister,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,2,Cabin Max,Cabin Max,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,3,ECOHUB,ECOHUB,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,4,Numada,Numada,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,5,Raykong,Raykong,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,6,Thulander,Thulander,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,7,EDIESI,EDIESI,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,8,Hayayu,Hayayu,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,9,Samsonite,Samsonite,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,10,Ryanair,Ryanair,ryanair.com,True
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,11,Vueling,Vueling,vueling.com,True
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,12,Iberia,Iberia,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,13,EasyJet,easyJet,easyjet.com,True
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,14,Amazon.es,Amazon.es,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,15,Deporvillage.com,Deporvillage.com,,False
+31c93e0a-7968-49e3-b0c0-3b7f69a9b157,2,116,16,MGI Tiendas,AS,as.com,True
+b432ec67-6594-442e-bf06-3eb4203dbe90,2,117,1,Kenia,Kenia,,False
+b432ec67-6594-442e-bf06-3eb4203dbe90,2,117,2,Tanzania,Tanzania,,False
+b432ec67-6594-442e-bf06-3eb4203dbe90,2,117,3,Go2Africa,Go2Africa,,False
+b432ec67-6594-442e-bf06-3eb4203dbe90,2,117,4,Westway Safaris,Westway Safaris,,False
+b432ec67-6594-442e-bf06-3eb4203dbe90,2,117,5,get safari tours,get safari tours,,False
+b432ec67-6594-442e-bf06-3eb4203dbe90,2,117,6,altezzatravel.es,altezzatravel.es,,False
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,1,Revolut Estándar,Revolut,revolut.com,True
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,2,N26 Estándar,N26,n26.com,True
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,3,Wise,Wise,wise.com,True
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,4,Trade Republic,Trade Republic,traderepublic.com,True
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,5,imagin,imagin,imagin.com,True
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,6,BBVA,BBVA,bbva.es,True
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,7,Santander,Santander,,False
+ff6dca66-1a30-4010-ab30-5adbb45bc572,2,118,8,Iberia Cards,Iberia Cards,,False
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,1,Wanderlog,Wanderlog,wanderlog.com,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,2,TripIt,TripIt,tripit.com,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,3,Google Maps,Google,,False
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,4,Roadtrippers,Roadtrippers,roadtrippers.com,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,5,Polarsteps,Polarsteps,polarsteps.com,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,6,Skyscanner,Skyscanner,skyscanner.es,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,7,Booking.com,Booking.com,booking.com,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,8,Airbnb,Airbnb,airbnb.es,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,9,Omio,Omio,omio.es,True
+ccd6dad7-520a-47e9-8b13-6c104a3f0f0c,2,120,10,Splitwise,Splitwise,splitwise.com,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,1,Mapbox,Mapbox,,False
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,2,OpenStreetMap,OpenStreetMap,,False
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,3,Agencia SEO,SeDigital,,False
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,4,BigSEO,BIGSEO,,False
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,5,NeoAttack,NeoAttack,neoattack.com,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,6,La Teva Web,La Teva Web,latevaweb.com,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,7,Dobuss,Dobuss,dobuss.es,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,8,Webpositer,Webpositer,,False
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,9,Rodanet,Rodanet,rodanet.com,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,10,Human Level,Human Level,humanlevel.com,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,11,Wanatop,Wanatop,wanatop.com,True
+55ae0147-74b8-46a4-98fa-325658ddcdbf,2,136,12,Flat 101,Flat 101,flat101.es,True
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,1,Semrush,Semrush,semrush.com,True
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,2,Ahrefs Brand Radar,Ahrefs,ahrefs.com,True
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,3,Profound,Profound,tryprofound.com,True
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,4,Peec AI,Peec AI,,False
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,5,Brand24 AI Visibility,Brand24 AI Visibility,,False
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,6,Chatbeat,Chatbeat,,False
+b81699b8-8dbe-408b-9285-b6ee9f6fe95c,2,137,7,Adobe LLM Optimizer,Adobe LLM Optimizer,,False
+0666b3d3-9af3-4dce-89e0-66e7b8428fe3,2,138,1,Semrush,Semrush,semrush.com,True
+0666b3d3-9af3-4dce-89e0-66e7b8428fe3,2,138,2,Ahrefs,Ahrefs,ahrefs.com,True
+0666b3d3-9af3-4dce-89e0-66e7b8428fe3,2,138,3,SE Ranking,SE Ranking,seranking.com,True
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,1,Google Search Console,Google,,False
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,2,PageSpeed Insights,PageSpeed Insights,,False
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,3,Ahrefs Free SEO Tools,Ahrefs,ahrefs.com,True
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,4,Screaming Frog SEO Spider,Screaming Frog,screamingfrog.co.uk,True
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,5,Ubersuggest,Ubersuggest,neilpatel.com,True
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,6,AnswerThePublic,AnswerThePublic,answerthepublic.com,True
+7d2c8bae-adb9-4963-90ee-40d29cfade71,2,139,7,SEO Minion,SEO Minion,,False
+4d59e52c-1340-4131-9e06-0f3cb67fb7b0,2,140,1,Webflow,Webflow,webflow.com,True
+4d59e52c-1340-4131-9e06-0f3cb67fb7b0,2,140,2,WordPress,WordPress,wordpress.org,True
+4d59e52c-1340-4131-9e06-0f3cb67fb7b0,2,140,3,Shopify,Shopify,shopify.com,True
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,1,Coursera,Coursera,coursera.org,True
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,2,Meta Social Media Marketing Professional Certificate,ING,ing.es,True
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,3,HubSpot Academy,HubSpot,hubspot.com,True
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,4,Google Skillshop,Google,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,5,Semrush Academy,Semrush,semrush.com,True
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,6,Udemy,Udemy,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,7,Domestika,Domestika,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,8,ESIC,ESIC,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,9,UNIR,UNIR,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,10,EAE Business School,EAE Business School,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,11,Universidad Europea,Universidad Europea,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,12,Meta Ads,Meta Ads,,False
+8d31bc71-8a5f-414b-ac6a-08990803231d,2,141,13,TikTok Ads,TikTok Ads,,False
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,1,WordPress,WordPress,wordpress.org,True
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,2,Webflow,Webflow,webflow.com,True
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,3,Shopify,Shopify,shopify.com,True
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,4,Drupal,Drupal,drupal.org,True
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,5,Joomla,Joomla,,False
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,6,Yoast SEO,Yoast,yoast.com,True
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,7,Rank Math,Rank Math,rankmath.com,True
+65b92781-cf8b-4c82-a990-b54c54fd398e,2,142,8,WooCommerce,WooCommerce,woocommerce.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,1,Zapier,Zapier,,False
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,2,Buffer,Buffer,,False
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,3,Marketing Brew,Marketing Brew,marketingbrew.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,4,MKT1,MKT1,,False
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,5,Marketing Examples (Harry Dry),Marketing Examples,marketingexamples.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,6,Everyone Hates Marketers,Everyone Hates Marketers,everyonehatesmarketers.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,7,Demand Curve,Demand Curve,demandcurve.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,8,Ahrefs Digest,Ahrefs,ahrefs.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,9,Backlinko,Backlinko,backlinko.com,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,10,Link in Bio (Rachel Karten),Link in Bio (Rachel Karten),,False
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,11,Go-to-Millions (Ari Murray),Go-to-Millions (Ari Murray),,False
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,12,Neil Patel Newsletter,Neil Patel Newsletter,,False
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,13,The Rundown AI,The Rundown AI,therundown.ai,True
+11dca336-289c-487c-9d1e-51cdd835508f,2,143,14,Superhuman AI,Superhuman AI,superhuman.ai,True
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,1,Google Ads,Google Ads,,False
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,2,Meta Ads,Meta Ads,,False
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,3,Facebook,Facebook,,False
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,4,Instagram,Instagram,,False
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,5,Performance Max,Performance Max,,False
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,6,Shopping,ING,ing.es,True
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,7,Tap Media Group,Tap Media Group,,False
+959655ac-07cc-40ec-8824-c54f1d28e051,2,144,8,La Hormiga Digital,La Hormiga Digital,,False
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,1,ChatGPT,ChatGPT,chatgpt.com,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,2,Claude,Claude,claude.ai,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,3,Perplexity,Perplexity,perplexity.ai,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,4,Midjourney,Midjourney,midjourney.com,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,5,Canva AI,Canva,canva.com,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,6,Runway,Runway,runwayml.com,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,7,Synthesia,Synthesia,,False
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,8,ElevenLabs,ElevenLabs,elevenlabs.io,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,9,Buffer AI,Buffer AI,,False
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,10,Metricool AI,Metricool AI,,False
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,11,Plus,VuelosPlus,vuelosplus.com,True
+a3a0c5cb-e80a-4967-aea4-d10fa234d8a2,2,145,12,CapCut,CapCut,,False
+4c502852-d7dd-4423-865a-84b9039bbb72,3,11,1,HubSpot,HubSpot,hubspot.com,True
+4c502852-d7dd-4423-865a-84b9039bbb72,3,11,2,Pipedrive,Pipedrive,pipedrive.com,True
+4c502852-d7dd-4423-865a-84b9039bbb72,3,11,3,Zoho,Zoho CRM,zoho.com,True
+4c502852-d7dd-4423-865a-84b9039bbb72,3,11,4,Salesforce,Salesforce,salesforce.com,True
+4c502852-d7dd-4423-865a-84b9039bbb72,3,11,5,Freshworks,Freshworks,,False
+4c502852-d7dd-4423-865a-84b9039bbb72,3,11,6,monday.com,monday.com,,False
+2cd67086-e50a-4d59-9a5f-e165ef0a9241,3,12,1,Brevo,Brevo,brevo.com,True
+2cd67086-e50a-4d59-9a5f-e165ef0a9241,3,12,2,Mailer Lite,Mailer Lite,,False
+2cd67086-e50a-4d59-9a5f-e165ef0a9241,3,12,3,Kit,Kit,,False
+2cd67086-e50a-4d59-9a5f-e165ef0a9241,3,12,4,ActiveCampaign,ActiveCampaign,activecampaign.com,True
+2cd67086-e50a-4d59-9a5f-e165ef0a9241,3,12,5,Mailchimp,Mailchimp,mailchimp.com,True
+2cd67086-e50a-4d59-9a5f-e165ef0a9241,3,12,6,Klaviyo,Klaviyo,klaviyo.com,True
+7cf84c10-8b99-4082-ab08-330557a2bb29,3,13,1,HubSpot,HubSpot,hubspot.com,True
+7cf84c10-8b99-4082-ab08-330557a2bb29,3,13,2,Salesforce,Salesforce,salesforce.com,True
+59f3db32-be98-4e91-81bf-59f3cf493fd3,3,14,1,Klaviyo,Klaviyo,klaviyo.com,True
+59f3db32-be98-4e91-81bf-59f3cf493fd3,3,14,2,Mailchimp,Mailchimp,mailchimp.com,True
+59f3db32-be98-4e91-81bf-59f3cf493fd3,3,14,3,Shopify,Shopify,shopify.com,True
+59f3db32-be98-4e91-81bf-59f3cf493fd3,3,14,4,WooCommerce,WooCommerce,woocommerce.com,True
+bb1e9114-28ab-4623-98ce-7f4011315f6e,3,15,1,HubSpot,HubSpot,hubspot.com,True
+bb1e9114-28ab-4623-98ce-7f4011315f6e,3,15,2,Zoho CRM,Zoho CRM,zoho.com,True
+bb1e9114-28ab-4623-98ce-7f4011315f6e,3,15,3,Bitrix24,Bitrix24,bitrix24.es,True
+bb1e9114-28ab-4623-98ce-7f4011315f6e,3,15,4,Freshsales,Freshsales,freshworks.com,True
+bb1e9114-28ab-4623-98ce-7f4011315f6e,3,15,5,EngageBay,EngageBay,engagebay.com,True
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,1,Brevo,Brevo,brevo.com,True
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,2,Zoho CRM,Zoho CRM,zoho.com,True
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,3,Pipedrive,Pipedrive,pipedrive.com,True
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,4,Freshsales,Freshsales,freshworks.com,True
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,5,Capsule CRM,Capsule CRM,,False
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,6,Monday CRM,Monday CRM,,False
+a98afb25-e341-4825-b962-ec8fdc63f441,3,16,7,Attio,Attio,,False
+2bedcb9f-eab6-4131-8721-e9f99e1878b9,3,17,1,HubSpot Marketing Hub,HubSpot,hubspot.com,True
+2bedcb9f-eab6-4131-8721-e9f99e1878b9,3,17,2,Marketo Engage,Adobe Marketo,adobe.com,True
+2bedcb9f-eab6-4131-8721-e9f99e1878b9,3,17,3,Salesforce Marketing Cloud Account Engagement,Salesforce,salesforce.com,True
+2bedcb9f-eab6-4131-8721-e9f99e1878b9,3,17,4,ActiveCampaign,ActiveCampaign,activecampaign.com,True
+2bedcb9f-eab6-4131-8721-e9f99e1878b9,3,17,5,Brevo,Brevo,brevo.com,True
+2bedcb9f-eab6-4131-8721-e9f99e1878b9,3,17,6,Zoho Marketing Plus,ING,ing.es,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,1,Inmovilla,Inmovilla,inmovilla.com,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,2,Inmoweb,Inmoweb,,False
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,3,HubSpot,HubSpot,hubspot.com,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,4,Pipedrive,Pipedrive,pipedrive.com,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,5,Zoho CRM,Zoho CRM,zoho.com,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,6,Freshsales,Freshsales,freshworks.com,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,7,Witei,Witei,witei.com,True
+fcded6f4-f6ea-48d6-93e8-381c1384ea85,3,18,8,Salesforce,Salesforce,salesforce.com,True
+339d2c80-f409-4392-9c92-624508c46c86,3,19,1,Trello,Trello,trello.com,True
+339d2c80-f409-4392-9c92-624508c46c86,3,19,2,Notion,Notion,notion.so,True
+217fb10b-3278-4da0-8a01-f4f9b04fc710,3,20,1,Substack,Substack,substack.com,True
+217fb10b-3278-4da0-8a01-f4f9b04fc710,3,20,2,Beehiiv,Beehiiv,beehiiv.com,True
+217fb10b-3278-4da0-8a01-f4f9b04fc710,3,20,3,Kit,Kit,,False
+217fb10b-3278-4da0-8a01-f4f9b04fc710,3,20,4,Mailchimp,Mailchimp,mailchimp.com,True
+217fb10b-3278-4da0-8a01-f4f9b04fc710,3,20,5,Ghost,Ghost,ghost.org,True
+ebd8aec5-454b-4996-bc05-0f8b427a9aed,3,36,1,Headspace,Headspace,headspace.com,True
+ebd8aec5-454b-4996-bc05-0f8b427a9aed,3,36,2,Calm,Calm,calm.com,True
+ebd8aec5-454b-4996-bc05-0f8b427a9aed,3,36,3,Insight Timer,Insight Timer,insighttimer.com,True
+ebd8aec5-454b-4996-bc05-0f8b427a9aed,3,36,4,Medito,Medito,,False
+ebd8aec5-454b-4996-bc05-0f8b427a9aed,3,36,5,Balance,Balance,balanceapp.com,True
+ebd8aec5-454b-4996-bc05-0f8b427a9aed,3,36,6,Waking Up,Waking Up,wakingup.com,True
+b2d55832-ac5c-4f62-870f-089982a1d4c8,3,37,1,Withings ScanWatch 2,ING,ing.es,True
+b2d55832-ac5c-4f62-870f-089982a1d4c8,3,37,2,Garmin Venu 4,Garmin,garmin.com,True
+b2d55832-ac5c-4f62-870f-089982a1d4c8,3,37,3,Samsung Galaxy Watch7,Samsung,samsung.com,True
+b2d55832-ac5c-4f62-870f-089982a1d4c8,3,37,4,Apple Watch,Apple,apple.com,True
+b2d55832-ac5c-4f62-870f-089982a1d4c8,3,37,5,Xiaomi Redmi Watch 5,Xiaomi,xiaomi.com,True
+45e3d177-4104-4cda-9127-e3596eef1bb4,3,39,1,Impact Whey Protein,Impact Whey Protein,,False
+45e3d177-4104-4cda-9127-e3596eef1bb4,3,39,2,100% Whey Gold Standard,100% Whey Gold Standard,,False
+45e3d177-4104-4cda-9127-e3596eef1bb4,3,39,3,Dymatize Elite Whey,Dymatize Elite Whey,,False
+45e3d177-4104-4cda-9127-e3596eef1bb4,3,39,4,Gold Standard 100% Isolate,Gold Standard 100% Isolate,,False
+45e3d177-4104-4cda-9127-e3596eef1bb4,3,39,5,HSN 2.0 Proteína de Soja Aislada,HSN 2.0 Proteína de Soja Aislada,,False
+b6a55293-64db-4e71-8674-af50f170c3dc,3,41,1,MyFitnessPal,MyFitnessPal,myfitnesspal.com,True
+b6a55293-64db-4e71-8674-af50f170c3dc,3,41,2,Cronometer,Cronometer,cronometer.com,True
+b6a55293-64db-4e71-8674-af50f170c3dc,3,41,3,Yazio,Yazio,yazio.com,True
+b6a55293-64db-4e71-8674-af50f170c3dc,3,41,4,FatSecret,FatSecret,fatsecret.es,True
+b6a55293-64db-4e71-8674-af50f170c3dc,3,41,5,MacroFactor,FACTO,cuentafacto.es,True
+23c815d5-7014-477e-9441-fd78fbff7e81,3,43,1,Emma Hybrid,Emma Hybrid,,False
+23c815d5-7014-477e-9441-fd78fbff7e81,3,43,2,Marmota Hybrid Luxe Edition,Marmota Hybrid Luxe Edition,,False
+23c815d5-7014-477e-9441-fd78fbff7e81,3,43,3,Cecotec Flow Pure | Vital 1900,Cecotec Flow Pure | Vital 1900,,False
+23c815d5-7014-477e-9441-fd78fbff7e81,3,43,4,Duérmete Online Box Hybrid,Duérmete Online Box Hybrid,,False
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,1,Interactive Brokers,Interactive Brokers,interactivebrokers.com,True
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,2,DEGIRO,DEGIRO,degiro.es,True
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,3,Trade Republic,Trade Republic,traderepublic.com,True
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,4,XTB,XTB,xtb.com,True
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,5,Scalable Capital,Scalable Capital,,False
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,6,MyInvestor,MyInvestor,myinvestor.es,True
+05118512-e14b-4997-8494-3350a8a9c0bd,3,61,7,Renta 4 Banco,Renta 4 Banco,,False
+d4e74c2f-7138-479a-9208-a7c8fa12b882,3,62,1,Revolut,Revolut,revolut.com,True
+d4e74c2f-7138-479a-9208-a7c8fa12b882,3,62,2,Trade Republic,Trade Republic,traderepublic.com,True
+d4e74c2f-7138-479a-9208-a7c8fa12b882,3,62,3,Raisin,Raisin,raisin.es,True
+d4e74c2f-7138-479a-9208-a7c8fa12b882,3,62,4,MyInvestor,MyInvestor,myinvestor.es,True
+d4e74c2f-7138-479a-9208-a7c8fa12b882,3,62,5,Bankinter,Bankinter,bankinter.com,True
+d4e74c2f-7138-479a-9208-a7c8fa12b882,3,62,6,Sabadell,Sabadell,,False
+1f4d32a1-dd3e-4cec-96d8-99f640f49869,3,63,1,Revolut,Revolut,revolut.com,True
+1f4d32a1-dd3e-4cec-96d8-99f640f49869,3,63,2,Openbank,Openbank,openbank.es,True
+1f4d32a1-dd3e-4cec-96d8-99f640f49869,3,63,3,ING,ING,ing.es,True
+1f4d32a1-dd3e-4cec-96d8-99f640f49869,3,63,4,N26,N26,n26.com,True
+827faa37-81f9-4560-9046-0fb2ecd22d90,3,64,1,Revolut,Revolut,revolut.com,True
+827faa37-81f9-4560-9046-0fb2ecd22d90,3,64,2,N26 Estándar,N26,n26.com,True
+827faa37-81f9-4560-9046-0fb2ecd22d90,3,64,3,Trade Republic,Trade Republic,traderepublic.com,True
+827faa37-81f9-4560-9046-0fb2ecd22d90,3,64,4,imagin,imagin,imagin.com,True
+827faa37-81f9-4560-9046-0fb2ecd22d90,3,64,5,Wise,Wise,wise.com,True
+7a18c207-dee4-49e7-8203-f8404029ff5b,3,65,1,MyInvestor,MyInvestor,myinvestor.es,True
+7a18c207-dee4-49e7-8203-f8404029ff5b,3,65,2,Indexa Capital,Indexa Capital,indexacapital.com,True
+7a18c207-dee4-49e7-8203-f8404029ff5b,3,65,3,Renta 4,Renta 4,,False
+7a18c207-dee4-49e7-8203-f8404029ff5b,3,65,4,EBN Banco,EBN Banco,,False
+1db08854-00a7-42f3-8b01-6887f8ff3d01,3,66,1,Wallet,BudgetBakers,budgetbakers.com,True
+1db08854-00a7-42f3-8b01-6887f8ff3d01,3,66,2,YNAB,YNAB,ynab.com,True
+1db08854-00a7-42f3-8b01-6887f8ff3d01,3,66,3,Fintonic,Fintonic,fintonic.com,True
+1db08854-00a7-42f3-8b01-6887f8ff3d01,3,66,4,Monefy,Monefy,,False
+1db08854-00a7-42f3-8b01-6887f8ff3d01,3,66,5,Money Manager,Money Manager,,False
+1db08854-00a7-42f3-8b01-6887f8ff3d01,3,66,6,Spendee,Spendee,spendee.com,True
+19f96801-4d24-4c78-aef1-3baf3d937a23,3,67,1,MSCI World,MSCI World,,False
+19f96801-4d24-4c78-aef1-3baf3d937a23,3,67,2,FTSE All-World,FTSE All-World,,False
+52c6eeb6-5e44-42c5-b03b-cf2d7958647c,3,68,1,Indexa Capital,Indexa Capital,indexacapital.com,True
+52c6eeb6-5e44-42c5-b03b-cf2d7958647c,3,68,2,MyInvestor,MyInvestor,myinvestor.es,True
+52c6eeb6-5e44-42c5-b03b-cf2d7958647c,3,68,3,Finizens,Finizens,finizens.com,True
+52c6eeb6-5e44-42c5-b03b-cf2d7958647c,3,68,4,inbestMe,inbestMe,inbestme.com,True
+4d86718c-6869-4969-a609-89cd0cf817b0,3,69,1,MyInvestor,MyInvestor,myinvestor.es,True
+4d86718c-6869-4969-a609-89cd0cf817b0,3,69,2,Indexa Capital,Indexa Capital,indexacapital.com,True
+4d86718c-6869-4969-a609-89cd0cf817b0,3,69,3,Finizens,Finizens,finizens.com,True
+4d86718c-6869-4969-a609-89cd0cf817b0,3,69,4,inbestMe,inbestMe,inbestme.com,True
+07074490-17bf-4da0-948b-3026cf3b864d,3,70,1,WiZink,WiZink,wizink.es,True
+07074490-17bf-4da0-948b-3026cf3b864d,3,70,2,Deutsche Bank,Deutsche Bank,deutsche-bank.es,True
+07074490-17bf-4da0-948b-3026cf3b864d,3,70,3,Miraltabank,Miralta,miraltabank.com,True
+07074490-17bf-4da0-948b-3026cf3b864d,3,70,4,Banca March,Banca March,,False
+07074490-17bf-4da0-948b-3026cf3b864d,3,70,5,Raisin,Raisin,raisin.es,True
+c7f81608-8285-4696-9e96-0c56a5dda3d1,3,86,1,adidas,adidas,adidas.es,True
+c7f81608-8285-4696-9e96-0c56a5dda3d1,3,86,2,Nike,Nike,nike.com,True
+c7f81608-8285-4696-9e96-0c56a5dda3d1,3,86,3,ASICS,ASICS,asics.com,True
+c7f81608-8285-4696-9e96-0c56a5dda3d1,3,86,4,Kiprun,Kiprun,,False
+c7f81608-8285-4696-9e96-0c56a5dda3d1,3,86,5,PUMA,PUMA,puma.com,True
+b4dd6658-714b-4f41-88eb-5829671edc46,3,87,1,Nike,Nike,nike.com,True
+b4dd6658-714b-4f41-88eb-5829671edc46,3,87,2,adidas,adidas,adidas.es,True
+b4dd6658-714b-4f41-88eb-5829671edc46,3,87,3,HOKA,Hoka,hoka.com,True
+b4dd6658-714b-4f41-88eb-5829671edc46,3,87,4,ASICS,ASICS,asics.com,True
+b4dd6658-714b-4f41-88eb-5829671edc46,3,87,5,Brooks,Brooks,brooksrunning.com,True
+12e7a07e-6c0d-45f6-81f3-e4082bd11580,3,88,1,Adidas Supernova,adidas,adidas.es,True
+12e7a07e-6c0d-45f6-81f3-e4082bd11580,3,88,2,Nike Pegasus,ASUS,asus.com,True
+4504d2c0-032d-43b6-aa86-3f09977ea3fb,3,89,1,Xiaomi Redmi Buds 6,Xiaomi,xiaomi.com,True
+4504d2c0-032d-43b6-aa86-3f09977ea3fb,3,89,2,JBL Tune Beam 2,JBL Tune Beam 2,,False
+4504d2c0-032d-43b6-aa86-3f09977ea3fb,3,89,3,Soundcore Q30,Soundcore,soundcore.com,True
+4504d2c0-032d-43b6-aa86-3f09977ea3fb,3,89,4,Sony WH-CH520,Sony,sony.es,True
+4504d2c0-032d-43b6-aa86-3f09977ea3fb,3,89,5,Sennheiser Momentum 4 Wireless,Sennheiser Momentum 4 Wireless,,False
+7b9bcaf3-2571-4a2c-befd-2e39fbbfc028,3,90,1,Google Pixel 10a,Google,,False
+7b9bcaf3-2571-4a2c-befd-2e39fbbfc028,3,90,2,Samsung Galaxy A57,Samsung,samsung.com,True
+7b9bcaf3-2571-4a2c-befd-2e39fbbfc028,3,90,3,POCO X8 Pro,POCO,,False
+7b9bcaf3-2571-4a2c-befd-2e39fbbfc028,3,90,4,Redmi Note 15 Pro,Xiaomi,xiaomi.com,True
+7b9bcaf3-2571-4a2c-befd-2e39fbbfc028,3,90,5,Motorola Moto G86,Motorola,motorola.es,True
+04ec0ffd-5d56-4f7c-9e18-2efaff9e8a5c,3,91,1,Lenovo IdeaPad Slim 3,Lenovo,lenovo.com,True
+04ec0ffd-5d56-4f7c-9e18-2efaff9e8a5c,3,91,2,Acer Aspire Go 15,AS,as.com,True
+04ec0ffd-5d56-4f7c-9e18-2efaff9e8a5c,3,91,3,ASUS Zenbook 14 OLED,ASUS,asus.com,True
+04ec0ffd-5d56-4f7c-9e18-2efaff9e8a5c,3,91,4,Apple MacBook Air M3,Apple,apple.com,True
+04ec0ffd-5d56-4f7c-9e18-2efaff9e8a5c,3,91,5,HP OmniBook 7 AI,HP,hp.com,True
+04ec0ffd-5d56-4f7c-9e18-2efaff9e8a5c,3,91,6,Dell Latitude,Dell Latitude,,False
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,1,iPhone,Apple,apple.com,True
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,2,AirPods,AirPods,,False
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,3,Android,Google,,False
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,4,Samsung,Samsung,samsung.com,True
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,5,OnePlus,OnePlus,oneplus.com,True
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,6,Xiaomi,Xiaomi,xiaomi.com,True
+a4e96d34-f4e0-4d81-939e-0957b545de5e,3,92,7,TechRadar,TechRadar,techradar.com,True
+b03c0418-eab8-4e84-be14-b0752c08109d,3,93,1,Garmin Forerunner 165 Music,Garmin,garmin.com,True
+b03c0418-eab8-4e84-be14-b0752c08109d,3,93,2,COROS Pace 3,Coros,coros.com,True
+b03c0418-eab8-4e84-be14-b0752c08109d,3,93,3,Suunto Race S,Suunto Race S,,False
+b762e688-b2d9-4765-b01b-163dda3c3de6,3,94,1,Xiaomi TV A Pro 2026,Xiaomi,xiaomi.com,True
+b762e688-b2d9-4765-b01b-163dda3c3de6,3,94,2,"TCL QLED 55""",TCL,tcl.com,True
+b762e688-b2d9-4765-b01b-163dda3c3de6,3,94,3,LG OLED C5,LG,lg.com,True
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,1,Brooks Adrenaline GTS 25,Brooks,brooksrunning.com,True
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,2,adidas Supernova Solution 3,adidas,adidas.es,True
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,3,Nike Structure 26,Nike,nike.com,True
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,4,Saucony Hurricane 25,Saucony,saucony.com,True
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,5,HOKA Arahi 8,Hoka,hoka.com,True
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,6,Topo Ultrafly 5,Topo Ultrafly 5,,False
+9c09aba7-9048-4754-a18b-0a8e20c2391f,3,95,7,ASICS Gel Kayano 33,ASICS,asics.com,True
+a6f1202c-90e1-48db-a69e-1b1a538806cd,3,112,1,Google Flights,Google,,False
+a6f1202c-90e1-48db-a69e-1b1a538806cd,3,112,2,Skyscanner,Skyscanner,skyscanner.es,True
+a6f1202c-90e1-48db-a69e-1b1a538806cd,3,112,3,KAYAK,KAYAK,kayak.es,True
+a6f1202c-90e1-48db-a69e-1b1a538806cd,3,112,4,Momondo,Momondo,momondo.es,True
+a6f1202c-90e1-48db-a69e-1b1a538806cd,3,112,5,Kiwi.com,Kiwi.com,kiwi.com,True
+3e3ba3e9-8b25-4160-b881-21c9775485f2,3,113,1,Airbnb,Airbnb,airbnb.es,True
+3e3ba3e9-8b25-4160-b881-21c9775485f2,3,113,2,Booking,Booking.com,booking.com,True
+71449b7e-c380-4bf7-a7b7-7020acf62e44,3,114,1,Santorini,Santorini,,False
+71449b7e-c380-4bf7-a7b7-7020acf62e44,3,114,2,Milos,Milos,,False
+71449b7e-c380-4bf7-a7b7-7020acf62e44,3,114,3,Naxos,Naxos,,False
+71449b7e-c380-4bf7-a7b7-7020acf62e44,3,114,4,Paros,Paros,,False
+71449b7e-c380-4bf7-a7b7-7020acf62e44,3,114,5,Folegandros,Folegandros,,False
+71449b7e-c380-4bf7-a7b7-7020acf62e44,3,114,6,Creta,Creta,,False
+224d1c9f-6520-4f4e-9275-5aad4f9e346d,3,115,1,Ryanair,Ryanair,ryanair.com,True
+224d1c9f-6520-4f4e-9275-5aad4f9e346d,3,115,2,easyJet,easyJet,easyjet.com,True
+224d1c9f-6520-4f4e-9275-5aad4f9e346d,3,115,3,Iberia Express,Iberia Express,,False
+224d1c9f-6520-4f4e-9275-5aad4f9e346d,3,115,4,Vueling,Vueling,vueling.com,True
+224d1c9f-6520-4f4e-9275-5aad4f9e346d,3,115,5,Volotea,Volotea,volotea.com,True
+224d1c9f-6520-4f4e-9275-5aad4f9e346d,3,115,6,Wizz Air,Wizz Air,wizzair.com,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,1,Forclaz Travel 500 Organizer 40 | L,Forclaz (Decathlon),decathlon.es,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,2,Decathlon,Decathlon,decathlon.es,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,3,Osprey Farpoint 40,Osprey,osprey.com,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,4,Alpin | Store,Alpin | Store,,False
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,5,Cotopaxi Allpa 35 | L,Cotopaxi,cotopaxi.com,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,6,El Corte Inglés,ING,ing.es,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,7,Cabin,Cabin,,False
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,8,Zero Classic 36 | L,AS,as.com,True
+4841af2f-6c83-49d2-9ff0-248d6761b7cf,3,116,9,Deporvillage.com,Deporvillage.com,,False
+d7bb2299-fc8f-46f0-ba69-7b8c469c1265,3,117,1,Tanzania,Tanzania,,False
+d7bb2299-fc8f-46f0-ba69-7b8c469c1265,3,117,2,Kenia,Kenia,,False
+31fd74d7-a161-48ca-ba55-d3965955c6f2,3,118,1,Revolut,Revolut,revolut.com,True
+31fd74d7-a161-48ca-ba55-d3965955c6f2,3,118,2,N26,N26,n26.com,True
+31fd74d7-a161-48ca-ba55-d3965955c6f2,3,118,3,Wise,Wise,wise.com,True
+31fd74d7-a161-48ca-ba55-d3965955c6f2,3,118,4,Trade Republic,Trade Republic,traderepublic.com,True
+31fd74d7-a161-48ca-ba55-d3965955c6f2,3,118,5,imagin,imagin,imagin.com,True
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,1,Lisboa,Lisboa,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,2,Praga,Praga,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,3,Budapest,Budapest,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,4,Ámsterdam,Ámsterdam,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,5,Viena,Viena,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,6,Cracovia,Cracovia,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,7,Split,Splitwise,splitwise.com,True
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,8,Copenhague,Copenhague,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,9,Florencia,Florencia,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,10,Brujas,AS,as.com,True
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,11,Sarajevo,Sarajevo,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,12,Bratislava,Bratislava,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,13,Valeta,Valeta,,False
+a79f4844-aad3-41ed-a34b-856372368d8e,3,119,14,Oporto,Oporto,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,1,Wanderlog,Wanderlog,wanderlog.com,True
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,2,Google Search Console,Google,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,3,GA4,GA4,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,4,TripIt,TripIt,tripit.com,True
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,5,Roadtrippers,Roadtrippers,roadtrippers.com,True
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,6,PackPoint,PackPoint,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,7,Hopper,Hopper,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,8,Skyscanner,Skyscanner,skyscanner.es,True
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,9,TravelSpend,TravelSpend,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,10,Tricount,Tricount,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,11,Citymapper,Citymapper,,False
+23c313b3-7d04-490f-9f3e-f8c2ac5a468d,3,120,12,Maps.me,Maps.me,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,1,Mapbox,Mapbox,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,2,OpenStreetMap,OpenStreetMap,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,3,Agencia SEO,SeDigital,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,4,Dobuss,Dobuss,dobuss.es,True
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,5,La Teva Web,La Teva Web,latevaweb.com,True
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,6,Neo | Attack,Neo | Attack,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,7,Big | SEO,Big | SEO,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,8,Webpositer,Webpositer,,False
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,9,Rodanet,Rodanet,rodanet.com,True
+9926a412-d124-4231-ba09-799e75fd7b98,3,136,10,Dos Setenta,Dos Setenta,,False
+8c18d619-904c-4916-8506-881696a8161a,3,137,1,Ahrefs AI Visibility Checker,Ahrefs,ahrefs.com,True
+8c18d619-904c-4916-8506-881696a8161a,3,137,2,Semrush AI Search Visibility Checker,Semrush,semrush.com,True
+8c18d619-904c-4916-8506-881696a8161a,3,137,3,Profound,Profound,tryprofound.com,True
+8c18d619-904c-4916-8506-881696a8161a,3,137,4,Otterly AI,Otterly AI,otterly.ai,True
+8c18d619-904c-4916-8506-881696a8161a,3,137,5,Trakkr AI,Trakkr,trakkr.ai,True
+8c18d619-904c-4916-8506-881696a8161a,3,137,6,GEOScan,GEOScan,,False
+8c18d619-904c-4916-8506-881696a8161a,3,137,7,Lumos AI Visibility,Lumos,,False
+8c18d619-904c-4916-8506-881696a8161a,3,137,8,Looker Studio,Looker Studio,,False
+8c18d619-904c-4916-8506-881696a8161a,3,137,9,Power BI,Power BI,,False
+a783e1dd-6073-47f4-be0f-e1c7eb1c58f6,3,138,1,Semrush,Semrush,semrush.com,True
+a783e1dd-6073-47f4-be0f-e1c7eb1c58f6,3,138,2,Ahrefs,Ahrefs,ahrefs.com,True
+a783e1dd-6073-47f4-be0f-e1c7eb1c58f6,3,138,3,Google Search Console,Google,,False
+a783e1dd-6073-47f4-be0f-e1c7eb1c58f6,3,138,4,GA4,GA4,,False
+a783e1dd-6073-47f4-be0f-e1c7eb1c58f6,3,138,5,Google Ads,Google Ads,,False
+a783e1dd-6073-47f4-be0f-e1c7eb1c58f6,3,138,6,Stack Compare,Stack Compare,,False
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,1,Google Search Console,Google,,False
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,2,PageSpeed Insights,PageSpeed Insights,,False
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,3,Ahrefs Free Tools,Ahrefs,ahrefs.com,True
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,4,Screaming Frog SEO Spider,Screaming Frog,screamingfrog.co.uk,True
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,5,Ubersuggest,Ubersuggest,neilpatel.com,True
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,6,AnswerThePublic,AnswerThePublic,answerthepublic.com,True
+fe73c608-3cc1-4d43-9b8f-8bcbfa8bc7c9,3,139,7,SEO Minion,SEO Minion,,False
+a92466c0-3305-4660-91f7-749a298c821e,3,140,1,WordPress,WordPress,wordpress.org,True
+a92466c0-3305-4660-91f7-749a298c821e,3,140,2,Webflow,Webflow,webflow.com,True
+a92466c0-3305-4660-91f7-749a298c821e,3,140,3,WooCommerce,WooCommerce,woocommerce.com,True
+a92466c0-3305-4660-91f7-749a298c821e,3,140,4,Shopify,Shopify,shopify.com,True
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,1,Coursera,Coursera,coursera.org,True
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,2,HubSpot Academy,HubSpot,hubspot.com,True
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,3,Meta Blueprint,Meta Blueprint,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,4,Google Skillshop,Google,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,5,University of Illinois,University of Illinois,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,6,University of Virginia,University of Virginia,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,7,Udemy,Udemy,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,8,Platzi,Platzi,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,9,EAE,EAE,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,10,UNIR,UNIR,,False
+d9a9637b-ea20-4a43-983b-11787a5c8083,3,141,11,ESIC,ESIC,,False
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,1,WordPress,WordPress,wordpress.org,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,2,Webflow,Webflow,webflow.com,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,3,Shopify,Shopify,shopify.com,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,4,Wix,Wix,wix.com,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,5,Squarespace,Squarespace,squarespace.com,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,6,Yoast SEO,Yoast,yoast.com,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,7,Rank Math,Rank Math,rankmath.com,True
+06bd4da8-00d5-473f-993a-feeb58627ad4,3,142,8,WooCommerce,WooCommerce,woocommerce.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,1,Marketing Brew,Marketing Brew,marketingbrew.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,2,MKT1 Newsletter,MKT1,,False
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,3,Everyone Hates Marketers,Everyone Hates Marketers,everyonehatesmarketers.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,4,Ahrefs Digest,Ahrefs,ahrefs.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,5,Backlinko Newsletter,Backlinko,backlinko.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,6,Marketing Examples,Marketing Examples,marketingexamples.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,7,Copywriting Course,Copywriting Course,copywritingcourse.com,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,8,Go-to-Millions,Go-to-Millions,,False
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,9,Sunday Branding Newsletter,ING,ing.es,True
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,10,Link in Bio,Link in Bio,,False
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,11,1337 CORP,1337 CORP,,False
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,12,SomosBiz Newsletter,SomosBiz Newsletter,,False
+272e9c0e-7248-4d21-bff8-9932cf469468,3,143,13,EcommLetter,EcommLetter,,False
+24bdbe14-deea-4bdf-bc42-472ea42bbf07,3,144,1,Google Ads,Google Ads,,False
+24bdbe14-deea-4bdf-bc42-472ea42bbf07,3,144,2,Meta Ads,Meta Ads,,False
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,1,ChatGPT,ChatGPT,chatgpt.com,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,2,Claude,Claude,claude.ai,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,3,Perplexity,Perplexity,perplexity.ai,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,4,Canva AI,Canva,canva.com,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,5,Midjourney,Midjourney,midjourney.com,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,6,Runway,Runway,runwayml.com,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,7,HeyGen,HeyGen,,False
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,8,ElevenLabs,ElevenLabs,elevenlabs.io,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,9,Gamma,Gamma,gamma.app,True
+278bdc7e-c22b-4131-8714-2fbc2b593036,3,145,10,Jasper,AS,as.com,True
